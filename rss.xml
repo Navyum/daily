@@ -6,11 +6,32 @@
     <link>https://github.camscanner.top/daily/</link>
     <description>每日追踪 Product Hunt 与 GitHub 热门项目，整理产品趋势、开源工具和效率应用。</description>
     <language>zh-CN</language>
-    <pubDate>Sat, 28 Nov 2026 16:32:44 GMT</pubDate>
-    <lastBuildDate>Sat, 28 Nov 2026 16:32:44 GMT</lastBuildDate>
+    <pubDate>Sun, 29 Nov 2026 16:40:43 GMT</pubDate>
+    <lastBuildDate>Sun, 29 Nov 2026 16:40:43 GMT</lastBuildDate>
     <generator>@vuepress/plugin-feed</generator>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
     <category>PH</category>
+    <item>
+      <title>PH今日热榜 | 2026-11-27</title>
+      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-11-27.html</link>
+      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-11-27.html</guid>
+      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-11-27</source>
+      <description>TOP1 Wizstar R1 Wizstar R1 【标语】：Seedance 2.0-level product videos at a lower cost 【介绍】：Wizstar R1 is an in-house AI video model built for affordable, everyday creation. Combine ...</description>
+      <category>PH</category>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-wizstar-r1"><span></span></a><a href="https://www.producthunt.com/products/wizstar" target="_blank" rel="noopener noreferrer">TOP1    Wizstar R1</a></h2>
+<p><img src="https://ph-files.imgix.net/3e1ca6ec-c247-4aa6-bbf9-5d3eec4fd9d2.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Wizstar R1" loading="lazy"><br><br>
+<strong>【标语】</strong>：Seedance 2.0-level product videos at a lower cost<br>
+<strong>【介绍】</strong>：Wizstar R1 is an in-house AI video model built for affordable, everyday creation. Combine up to nine reference images and videos to generate 5–15-second videos with native audio, guided by your products, characters, scenes, and styles. R1 excels at animation and 3D content and matches Seedance 2.0's usable-output rate for product videos in internal tests. Eligible members enjoy unlimited, credit-free generation, giving creators more freedom to experiment and refine their ideas.<br>
+<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/MFADSN4RJLJCWY" target="_blank" rel="noopener noreferrer">立即访问</a><br>
+<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/wizstar" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
+<p><strong>关键词</strong>：videos,Seedance,2.0,product,R1,level<br>
+<strong>票数</strong>： 🔺282<br>
+<strong>是否精选</strong>：是<br>
+<strong>发布时间</strong>：2026年11月27日 PM04:01 (北京时间)<br><br></p>
+]]></content:encoded>
+      <enclosure url="https://ph-files.imgix.net/3e1ca6ec-c247-4aa6-bbf9-5d3eec4fd9d2.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
+    </item>
     <item>
       <title>PH今日热榜 | 2026-11-26</title>
       <link>https://github.camscanner.top/daily/posts/PH-daily-2026-11-26.html</link>
@@ -199,27 +220,6 @@
 <strong>发布时间</strong>：2026年11月18日 PM04:01 (北京时间)<br><br></p>
 ]]></content:encoded>
       <enclosure url="https://ph-files.imgix.net/launch-image-uploads/cce1b5a7-16b7-4782-82b8-b8e7da6970b8/f144d846b5ab511a8e073598343a6ea3efa28621e445131e8b0b4b42ea8136a1.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
-    </item>
-    <item>
-      <title>PH今日热榜 | 2026-11-17</title>
-      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-11-17.html</link>
-      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-11-17.html</guid>
-      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-11-17</source>
-      <description>TOP1 RankSpot RankSpot 【标语】：Pay-as-you-go SEO and AI Search execution layer for agents 【介绍】：RankSpot is the SEO and AI Search execution layer for agents. Connect the MCP to Clau...</description>
-      <category>PH</category>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-rankspot"><span></span></a><a href="https://www.producthunt.com/products/rankspot" target="_blank" rel="noopener noreferrer">TOP1    RankSpot</a></h2>
-<p><img src="https://ph-files.imgix.net/df9a58a9-cff3-41a9-9e7d-7a982df725e2.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="RankSpot" loading="lazy"><br><br>
-<strong>【标语】</strong>：Pay-as-you-go SEO and AI Search execution layer for agents<br>
-<strong>【介绍】</strong>：RankSpot is the SEO and AI Search execution layer for agents. Connect the MCP to Claude or ChatGPT in 2 minutes and your agent does the work: it writes articles from what already ranks on Google in 100+ languages, publishes them, and pitches ranking sites from your mailbox for backlinks. Run every client or business from one chat. No subscription: $3 an article, $0.004 a prompt check, reading your data free. Start with $1 of credit and a free article.<br>
-<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/ZXC3TLTUHNL3JP" target="_blank" rel="noopener noreferrer">立即访问</a><br>
-<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/rankspot" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
-<p><strong>关键词</strong>：your,SEO,AI,Search,execution,layer<br>
-<strong>票数</strong>： 🔺434<br>
-<strong>是否精选</strong>：是<br>
-<strong>发布时间</strong>：2026年11月17日 PM04:01 (北京时间)<br><br></p>
-]]></content:encoded>
-      <enclosure url="https://ph-files.imgix.net/df9a58a9-cff3-41a9-9e7d-7a982df725e2.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
     </item>
   </channel>
 </rss>
