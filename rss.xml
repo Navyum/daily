@@ -6,11 +6,32 @@
     <link>https://github.camscanner.top/daily/</link>
     <description>每日追踪 Product Hunt 与 GitHub 热门项目，整理产品趋势、开源工具和效率应用。</description>
     <language>zh-CN</language>
-    <pubDate>Mon, 30 Nov 2026 20:43:23 GMT</pubDate>
-    <lastBuildDate>Mon, 30 Nov 2026 20:43:23 GMT</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 05:18:00 GMT</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:18:00 GMT</lastBuildDate>
     <generator>@vuepress/plugin-feed</generator>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
     <category>PH</category>
+    <item>
+      <title>PH今日热榜 | 2026-11-29</title>
+      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-11-29.html</link>
+      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-11-29.html</guid>
+      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-11-29</source>
+      <description>TOP1 Voice Cursor Voice Cursor 【标语】：Speak to your computer. It handles the rest 【介绍】：Voice Cursor is a voice interface for your computer. It turns speech into clean, formatted t...</description>
+      <category>PH</category>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-voice-cursor"><span></span></a><a href="https://www.producthunt.com/products/voice-cursor" target="_blank" rel="noopener noreferrer">TOP1    Voice Cursor</a></h2>
+<p><img src="https://ph-files.imgix.net/6ad5e431-332a-4a66-8f73-376d1ca227c6.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Voice Cursor" loading="lazy"><br><br>
+<strong>【标语】</strong>：Speak to your computer. It handles the rest<br>
+<strong>【介绍】</strong>：Voice Cursor is a voice interface for your computer. It turns speech into clean, formatted text, lets you edit by voice, fills in saved details, and learns from your spelling corrections. With Action Mode, say what you want done, and Voice Cursor will work out the steps, carry them out across your connected apps, and show you the result.<br>
+<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/LSZGQIHIANAIL3" target="_blank" rel="noopener noreferrer">立即访问</a><br>
+<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/voice-cursor" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
+<p><strong>关键词</strong>：your,computer,Cursor,voice,out,Speak<br>
+<strong>票数</strong>： 🔺348<br>
+<strong>是否精选</strong>：是<br>
+<strong>发布时间</strong>：2026年11月29日 PM04:01 (北京时间)<br><br></p>
+]]></content:encoded>
+      <enclosure url="https://ph-files.imgix.net/6ad5e431-332a-4a66-8f73-376d1ca227c6.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
+    </item>
     <item>
       <title>PH今日热榜 | 2026-11-28</title>
       <link>https://github.camscanner.top/daily/posts/PH-daily-2026-11-28.html</link>
@@ -199,27 +220,6 @@
 <strong>发布时间</strong>：2026年11月20日 PM04:01 (北京时间)<br><br></p>
 ]]></content:encoded>
       <enclosure url="https://ph-files.imgix.net/cb4f4249-89e3-49d3-b59c-27a94e079519.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
-    </item>
-    <item>
-      <title>PH今日热榜 | 2026-11-19</title>
-      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-11-19.html</link>
-      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-11-19.html</guid>
-      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-11-19</source>
-      <description>TOP1 TestSprite 4.0 TestSprite 4.0 【标语】：Fix one thing, break another? This agent checks it all 【介绍】：Your coding agent fixes one thing and breaks another. TestSprite 4.0 is a bra...</description>
-      <category>PH</category>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-testsprite-4-0"><span></span></a><a href="https://www.producthunt.com/products/testsprite" target="_blank" rel="noopener noreferrer">TOP1    TestSprite 4.0</a></h2>
-<p><img src="https://ph-files.imgix.net/725acadf-a563-4f71-9403-e3c172ff5cca.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="TestSprite 4.0" loading="lazy"><br><br>
-<strong>【标语】</strong>：Fix one thing, break another? This agent checks it all<br>
-<strong>【介绍】</strong>：Your coding agent fixes one thing and breaks another. TestSprite 4.0 is a brand-new testing agent that remembers what your app should do and checks all of it, every time. Tell it in plain words what to test. It explores your running app, writes and runs the end-to-end tests, tells you which failures are real bugs, and keeps checking every change from the web, your terminal or your pull requests.<br>
-<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/7TKIXW445YMK2C" target="_blank" rel="noopener noreferrer">立即访问</a><br>
-<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/testsprite" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
-<p><strong>关键词</strong>：your,agent,thing,another,checks,what<br>
-<strong>票数</strong>： 🔺363<br>
-<strong>是否精选</strong>：是<br>
-<strong>发布时间</strong>：2026年11月19日 PM04:01 (北京时间)<br><br></p>
-]]></content:encoded>
-      <enclosure url="https://ph-files.imgix.net/725acadf-a563-4f71-9403-e3c172ff5cca.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
     </item>
   </channel>
 </rss>
