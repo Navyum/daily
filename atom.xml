@@ -4,16 +4,41 @@
   <title>DAYHACK</title>
   <subtitle>每日追踪 Product Hunt 与 GitHub 热门项目，整理产品趋势、开源工具和效率应用。</subtitle>
   <icon>https://github.camscanner.top/daily/favicon.ico</icon>
-  <updated>2026-12-03T09:42:23.813Z</updated>
+  <updated>2026-12-04T16:36:01.538Z</updated>
   <generator>@vuepress/plugin-feed</generator>
   <link rel="self" href="https://github.camscanner.top/daily/atom.xml"/>
   <link rel="alternate" href="https://github.camscanner.top/daily/"/>
   <category term="PH"/>
   <entry>
+    <title type="text">PH今日热榜 | 2026-12-02</title>
+    <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-02.html</id>
+    <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-02.html"/>
+    <updated>2026-12-04T16:36:01.539Z</updated>
+    <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-wellows-2-0"><span></span></a><a href="https://www.producthunt.com/products/wellows-3" target="_blank" rel="noopener noreferrer">TOP1    Wellows 2.0</a></h2>
+<p><img src="https://ph-files.imgix.net/375a6310-6a36-469f-9b3e-b01c778f2740.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Wellows 2.0" loading="lazy"><br><br>
+<strong>【标语】</strong>：Get cited in ChatGPT and Google AI, and stay cited<br>
+<strong>【介绍】</strong>：In ChatGPT, 85% of cited URLs change every week (SISTRIX). Wellows shows which citations stick and what to fix. What's new: - Outreach + Stickiness Score: target only pages AI keeps citing - Content Optimization: exact edits per page with evidence, cannibalization and internal link fixes - Content creation: live SERP and LLM analysis in your brand guidelines - GamePlan: 30 days, ranked - Pitches: white-label agency reports - Technical Audit: 27 tests, a score out of 100, exact fixes<br>
+<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/243GL5ZFTVGP75" target="_blank" rel="noopener noreferrer">立即访问</a><br>
+<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/wellows-3" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>]]></summary>
+    <content type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-wellows-2-0"><span></span></a><a href="https://www.producthunt.com/products/wellows-3" target="_blank" rel="noopener noreferrer">TOP1    Wellows 2.0</a></h2>
+<p><img src="https://ph-files.imgix.net/375a6310-6a36-469f-9b3e-b01c778f2740.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Wellows 2.0" loading="lazy"><br><br>
+<strong>【标语】</strong>：Get cited in ChatGPT and Google AI, and stay cited<br>
+<strong>【介绍】</strong>：In ChatGPT, 85% of cited URLs change every week (SISTRIX). Wellows shows which citations stick and what to fix. What's new: - Outreach + Stickiness Score: target only pages AI keeps citing - Content Optimization: exact edits per page with evidence, cannibalization and internal link fixes - Content creation: live SERP and LLM analysis in your brand guidelines - GamePlan: 30 days, ranked - Pitches: white-label agency reports - Technical Audit: 27 tests, a score out of 100, exact fixes<br>
+<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/243GL5ZFTVGP75" target="_blank" rel="noopener noreferrer">立即访问</a><br>
+<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/wellows-3" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
+<p><strong>关键词</strong>：cited,ChatGPT,AI,Content,exact,fixes<br>
+<strong>票数</strong>： 🔺361<br>
+<strong>是否精选</strong>：是<br>
+<strong>发布时间</strong>：2026年12月02日 PM04:01 (北京时间)<br><br></p>
+]]></content>
+    <category term="PH"/>
+    <published>2026-12-02T00:00:00.000Z</published>
+  </entry>
+  <entry>
     <title type="text">PH今日热榜 | 2026-12-01</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-01.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-01.html"/>
-    <updated>2026-12-03T09:42:23.814Z</updated>
+    <updated>2026-12-04T16:36:01.557Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-obvious"><span></span></a><a href="https://www.producthunt.com/products/obvious" target="_blank" rel="noopener noreferrer">TOP1    Obvious</a></h2>
 <p><img src="https://ph-files.imgix.net/7a0a80cc-1d66-4d1f-8666-6b75bf7183d5.gif?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Obvious" loading="lazy"><br><br>
 <strong>【标语】</strong>：Build your dream software factory<br>
@@ -38,7 +63,7 @@
     <title type="text">PH今日热榜 | 2026-11-29</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-11-29.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-11-29.html"/>
-    <updated>2026-12-03T09:42:23.829Z</updated>
+    <updated>2026-12-04T16:36:01.571Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-voice-cursor"><span></span></a><a href="https://www.producthunt.com/products/voice-cursor" target="_blank" rel="noopener noreferrer">TOP1    Voice Cursor</a></h2>
 <p><img src="https://ph-files.imgix.net/6ad5e431-332a-4a66-8f73-376d1ca227c6.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Voice Cursor" loading="lazy"><br><br>
 <strong>【标语】</strong>：Speak to your computer. It handles the rest<br>
@@ -63,7 +88,7 @@
     <title type="text">PH今日热榜 | 2026-11-28</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-11-28.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-11-28.html"/>
-    <updated>2026-12-03T09:42:23.842Z</updated>
+    <updated>2026-12-04T16:36:01.582Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-overads-io"><span></span></a><a href="https://www.producthunt.com/products/overads-io" target="_blank" rel="noopener noreferrer">TOP1    overads.io</a></h2>
 <p><img src="https://ph-files.imgix.net/0780240c-2cbe-4e25-bdd5-b842aa3c3c11.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="overads.io" loading="lazy"><br><br>
 <strong>【标语】</strong>：Marketing and GTM that run while you sleep<br>
@@ -88,7 +113,7 @@
     <title type="text">PH今日热榜 | 2026-11-27</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-11-27.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-11-27.html"/>
-    <updated>2026-12-03T09:42:23.849Z</updated>
+    <updated>2026-12-04T16:36:01.596Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-wizstar-r1"><span></span></a><a href="https://www.producthunt.com/products/wizstar" target="_blank" rel="noopener noreferrer">TOP1    Wizstar R1</a></h2>
 <p><img src="https://ph-files.imgix.net/3e1ca6ec-c247-4aa6-bbf9-5d3eec4fd9d2.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Wizstar R1" loading="lazy"><br><br>
 <strong>【标语】</strong>：Seedance 2.0-level product videos at a lower cost<br>
@@ -113,7 +138,7 @@
     <title type="text">PH今日热榜 | 2026-11-26</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-11-26.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-11-26.html"/>
-    <updated>2026-12-03T09:42:23.861Z</updated>
+    <updated>2026-12-04T16:36:01.610Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-hub"><span></span></a><a href="https://www.producthunt.com/products/hub-20" target="_blank" rel="noopener noreferrer">TOP1    Hub</a></h2>
 <p><img src="https://ph-files.imgix.net/launch-image-uploads/37db94e3-5648-4389-9b04-08fec8a2a075/fee29ad8544eee167257a2215762dc1217ba97c5127fab033ef102a8dadb876f.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Hub" loading="lazy"><br><br>
 <strong>【标语】</strong>：Run 100 Claude Code or Codex sessions like 5<br>
@@ -138,7 +163,7 @@
     <title type="text">PH今日热榜 | 2026-11-25</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-11-25.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-11-25.html"/>
-    <updated>2026-12-03T09:42:23.871Z</updated>
+    <updated>2026-12-04T16:36:01.618Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-myclaw-3-0"><span></span></a><a href="https://www.producthunt.com/products/myclaw-3-0" target="_blank" rel="noopener noreferrer">TOP1    MyClaw 3.0</a></h2>
 <p><img src="https://ph-files.imgix.net/f834d013-e2d5-4082-afed-4c8450160364.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="MyClaw 3.0" loading="lazy"><br><br>
 <strong>【标语】</strong>：Build an always-on AI team with shared memory<br>
@@ -163,7 +188,7 @@
     <title type="text">PH今日热榜 | 2026-11-24</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-11-24.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-11-24.html"/>
-    <updated>2026-12-03T09:42:23.880Z</updated>
+    <updated>2026-12-04T16:36:01.633Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-distribution-dev"><span></span></a><a href="https://www.producthunt.com/products/distribution-dev" target="_blank" rel="noopener noreferrer">TOP1    distribution.dev</a></h2>
 <p><img src="https://ph-files.imgix.net/launch-image-uploads/1cdfb3bf-2554-4e80-b976-5a4b92e589d7/ade5c1b82dd9cbbe1f8d6e01c7b4c3a24f4e08f107a079956678c8bfe1232ac7.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="distribution.dev" loading="lazy"><br><br>
 <strong>【标语】</strong>：Advertise to developers on many sites with one campaign<br>
@@ -188,7 +213,7 @@
     <title type="text">PH今日热榜 | 2026-11-23</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-11-23.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-11-23.html"/>
-    <updated>2026-12-03T09:42:23.890Z</updated>
+    <updated>2026-12-04T16:36:01.647Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-letter-visitors"><span></span></a><a href="https://www.producthunt.com/products/visitors" target="_blank" rel="noopener noreferrer">TOP1    Letter Visitors</a></h2>
 <p><img src="https://ph-files.imgix.net/launch-image-uploads/07f58697-0b85-4598-84e8-775e697238b8/5759ba8985ad52a65febde527f7d75de0ca57d9f04361e6626f5c8af9eff8403.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Letter Visitors" loading="lazy"><br><br>
 <strong>【标语】</strong>：See website visitors on your website itself<br>
@@ -213,7 +238,7 @@
     <title type="text">PH今日热榜 | 2026-11-22</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-11-22.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-11-22.html"/>
-    <updated>2026-12-03T09:42:23.897Z</updated>
+    <updated>2026-12-04T16:36:01.661Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-yoroll"><span></span></a><a href="https://www.producthunt.com/products/yoroll" target="_blank" rel="noopener noreferrer">TOP1    Yoroll</a></h2>
 <p><img src="https://ph-files.imgix.net/e3de00d0-b549-4e7e-b8f9-34222a09983e.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Yoroll" loading="lazy"><br><br>
 <strong>【标语】</strong>：Build playable stories without a game engine<br>
@@ -233,30 +258,5 @@
 ]]></content>
     <category term="PH"/>
     <published>2026-11-22T00:00:00.000Z</published>
-  </entry>
-  <entry>
-    <title type="text">PH今日热榜 | 2026-11-21</title>
-    <id>https://github.camscanner.top/daily/posts/PH-daily-2026-11-21.html</id>
-    <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-11-21.html"/>
-    <updated>2026-12-03T09:42:23.909Z</updated>
-    <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-altercontacts"><span></span></a><a href="https://www.producthunt.com/products/alter-contacts-ai-client-relationships" target="_blank" rel="noopener noreferrer">TOP1    AlterContacts</a></h2>
-<p><img src="https://ph-files.imgix.net/72b0236c-d52d-4cf1-8265-44a19196099c.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="AlterContacts" loading="lazy"><br><br>
-<strong>【标语】</strong>：AI client relationship assistant that thinks and does ahead<br>
-<strong>【介绍】</strong>：AlterContacts is a voice-first AI assistant that helps you remember every client and never miss an important follow-up. Just talk about your meeting, and Alter organizes the details, updates the client's profile, and remembers what you promised. It notices upcoming renewals, personal milestones, and relationships that need attention, then prepares your next message for approval. Built for financial advisors, brokers, and consultants who care about relationships, not CRM data entry.<br>
-<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/P3PTYNAORNS7UV" target="_blank" rel="noopener noreferrer">立即访问</a><br>
-<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/alter-contacts-ai-client-relationships" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>]]></summary>
-    <content type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-altercontacts"><span></span></a><a href="https://www.producthunt.com/products/alter-contacts-ai-client-relationships" target="_blank" rel="noopener noreferrer">TOP1    AlterContacts</a></h2>
-<p><img src="https://ph-files.imgix.net/72b0236c-d52d-4cf1-8265-44a19196099c.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="AlterContacts" loading="lazy"><br><br>
-<strong>【标语】</strong>：AI client relationship assistant that thinks and does ahead<br>
-<strong>【介绍】</strong>：AlterContacts is a voice-first AI assistant that helps you remember every client and never miss an important follow-up. Just talk about your meeting, and Alter organizes the details, updates the client's profile, and remembers what you promised. It notices upcoming renewals, personal milestones, and relationships that need attention, then prepares your next message for approval. Built for financial advisors, brokers, and consultants who care about relationships, not CRM data entry.<br>
-<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/P3PTYNAORNS7UV" target="_blank" rel="noopener noreferrer">立即访问</a><br>
-<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/alter-contacts-ai-client-relationships" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
-<p><strong>关键词</strong>：client,AI,assistant,about,your,relationships<br>
-<strong>票数</strong>： 🔺304<br>
-<strong>是否精选</strong>：是<br>
-<strong>发布时间</strong>：2026年11月21日 PM04:01 (北京时间)<br><br></p>
-]]></content>
-    <category term="PH"/>
-    <published>2026-11-21T00:00:00.000Z</published>
   </entry>
 </feed>
