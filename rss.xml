@@ -6,11 +6,32 @@
     <link>https://github.camscanner.top/daily/</link>
     <description>每日追踪 Product Hunt 与 GitHub 热门项目，整理产品趋势、开源工具和效率应用。</description>
     <language>zh-CN</language>
-    <pubDate>Fri, 04 Dec 2026 16:36:01 GMT</pubDate>
-    <lastBuildDate>Fri, 04 Dec 2026 16:36:01 GMT</lastBuildDate>
+    <pubDate>Sat, 05 Dec 2026 16:45:25 GMT</pubDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:45:25 GMT</lastBuildDate>
     <generator>@vuepress/plugin-feed</generator>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
     <category>PH</category>
+    <item>
+      <title>PH今日热榜 | 2026-12-03</title>
+      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-03.html</link>
+      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-12-03.html</guid>
+      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-12-03</source>
+      <description>TOP1 hiCreator hiCreator 【标语】：Turn a product link into a signed influencer campaign 【介绍】：hiCreator is an AI agent that runs influencer campaigns for founders, brand teams and ag...</description>
+      <category>PH</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-hicreator"><span></span></a><a href="https://www.producthunt.com/products/hicreator" target="_blank" rel="noopener noreferrer">TOP1    hiCreator</a></h2>
+<p><img src="https://ph-files.imgix.net/a9e830af-bfe0-4128-af3f-a57ca8849157.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="hiCreator" loading="lazy"><br><br>
+<strong>【标语】</strong>：Turn a product link into a signed influencer campaign<br>
+<strong>【介绍】</strong>：hiCreator is an AI agent that runs influencer campaigns for founders, brand teams and agencies. Unlike creator databases that leave you filtering lists and chasing replies, it takes a product link, finds creators whose content and audience fit across Instagram, TikTok, YouTube and X, then reaches out, follows up and negotiates within your budget. Contracts and payouts run in one place, with no payout fees. Use it on the web, Chrome extension, or as a Skill in Claude Code, Codex and Cursor.<br>
+<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/FHFSWDXZV7XNBF" target="_blank" rel="noopener noreferrer">立即访问</a><br>
+<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/hicreator" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
+<p><strong>关键词</strong>：product,link,influencer,Turn,into,signed<br>
+<strong>票数</strong>： 🔺507<br>
+<strong>是否精选</strong>：是<br>
+<strong>发布时间</strong>：2026年12月03日 PM04:01 (北京时间)<br><br></p>
+]]></content:encoded>
+      <enclosure url="https://ph-files.imgix.net/a9e830af-bfe0-4128-af3f-a57ca8849157.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
+    </item>
     <item>
       <title>PH今日热榜 | 2026-12-02</title>
       <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-02.html</link>
@@ -199,27 +220,6 @@
 <strong>发布时间</strong>：2026年11月23日 PM04:01 (北京时间)<br><br></p>
 ]]></content:encoded>
       <enclosure url="https://ph-files.imgix.net/launch-image-uploads/07f58697-0b85-4598-84e8-775e697238b8/5759ba8985ad52a65febde527f7d75de0ca57d9f04361e6626f5c8af9eff8403.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
-    </item>
-    <item>
-      <title>PH今日热榜 | 2026-11-22</title>
-      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-11-22.html</link>
-      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-11-22.html</guid>
-      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-11-22</source>
-      <description>TOP1 Yoroll Yoroll 【标语】：Build playable stories without a game engine 【介绍】：Yoroll lets anyone turn stories into playable, cinematic games without coding or a game engine. Start w...</description>
-      <category>PH</category>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-yoroll"><span></span></a><a href="https://www.producthunt.com/products/yoroll" target="_blank" rel="noopener noreferrer">TOP1    Yoroll</a></h2>
-<p><img src="https://ph-files.imgix.net/e3de00d0-b549-4e7e-b8f9-34222a09983e.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Yoroll" loading="lazy"><br><br>
-<strong>【标语】</strong>：Build playable stories without a game engine<br>
-<strong>【介绍】</strong>：Yoroll lets anyone turn stories into playable, cinematic games without coding or a game engine. Start with a script, image, or video clip, then direct the scenes, add player choices, and create branching storylines with different outcomes. AI helps bring everything together into an interactive experience you can share. It's more like directing your own interactive movie than programming a game.<br>
-<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/XKLWN5SDJ5RSLW" target="_blank" rel="noopener noreferrer">立即访问</a><br>
-<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/yoroll" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
-<p><strong>关键词</strong>：game,playable,stories,without,into,interactive<br>
-<strong>票数</strong>： 🔺358<br>
-<strong>是否精选</strong>：是<br>
-<strong>发布时间</strong>：2026年11月22日 PM04:01 (北京时间)<br><br></p>
-]]></content:encoded>
-      <enclosure url="https://ph-files.imgix.net/e3de00d0-b549-4e7e-b8f9-34222a09983e.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
     </item>
   </channel>
 </rss>
