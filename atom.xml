@@ -4,16 +4,41 @@
   <title>DAYHACK</title>
   <subtitle>每日追踪 Product Hunt 与 GitHub 热门项目，整理产品趋势、开源工具和效率应用。</subtitle>
   <icon>https://github.camscanner.top/daily/favicon.ico</icon>
-  <updated>2026-12-07T21:17:47.103Z</updated>
+  <updated>2026-12-08T19:58:34.134Z</updated>
   <generator>@vuepress/plugin-feed</generator>
   <link rel="self" href="https://github.camscanner.top/daily/atom.xml"/>
   <link rel="alternate" href="https://github.camscanner.top/daily/"/>
   <category term="PH"/>
   <entry>
+    <title type="text">PH今日热榜 | 2026-12-06</title>
+    <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-06.html</id>
+    <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-06.html"/>
+    <updated>2026-12-08T19:58:34.135Z</updated>
+    <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-mira"><span></span></a><a href="https://www.producthunt.com/products/mirasim" target="_blank" rel="noopener noreferrer">TOP1    Mira</a></h2>
+<p><img src="https://ph-files.imgix.net/1dc5189d-7f7c-49c7-a361-7d26af50fc5c.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Mira" loading="lazy"><br><br>
+<strong>【标语】</strong>：The agent workspace for builders who can't stop shipping<br>
+<strong>【介绍】</strong>：IDEs gave you autocomplete. ADEs gave you solo coding windows. Mira is the next-gen AI workspace where you direct unlimited agents with AI triage and cross-session @-handoffs. Run all frontier models on one plan (up to 90% off from $10, or BYOK free). Go beyond code with all-in-one Agent Tools (35 platforms, 128 APIs, 60+ MCP; save $1,000+/mo). Work multiplayer with always-on cloud &amp; mobile approval, plain files on your disk, and 1-click Cursor, Orca T3 Code import.<br>
+<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/WXDVTHVEA6RQ4N" target="_blank" rel="noopener noreferrer">立即访问</a><br>
+<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/mirasim" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>]]></summary>
+    <content type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-mira"><span></span></a><a href="https://www.producthunt.com/products/mirasim" target="_blank" rel="noopener noreferrer">TOP1    Mira</a></h2>
+<p><img src="https://ph-files.imgix.net/1dc5189d-7f7c-49c7-a361-7d26af50fc5c.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Mira" loading="lazy"><br><br>
+<strong>【标语】</strong>：The agent workspace for builders who can't stop shipping<br>
+<strong>【介绍】</strong>：IDEs gave you autocomplete. ADEs gave you solo coding windows. Mira is the next-gen AI workspace where you direct unlimited agents with AI triage and cross-session @-handoffs. Run all frontier models on one plan (up to 90% off from $10, or BYOK free). Go beyond code with all-in-one Agent Tools (35 platforms, 128 APIs, 60+ MCP; save $1,000+/mo). Work multiplayer with always-on cloud &amp; mobile approval, plain files on your disk, and 1-click Cursor, Orca T3 Code import.<br>
+<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/WXDVTHVEA6RQ4N" target="_blank" rel="noopener noreferrer">立即访问</a><br>
+<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/mirasim" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
+<p><strong>关键词</strong>：workspace,gave,AI,agent,builders,who<br>
+<strong>票数</strong>： 🔺345<br>
+<strong>是否精选</strong>：是<br>
+<strong>发布时间</strong>：2026年12月06日 PM04:01 (北京时间)<br><br></p>
+]]></content>
+    <category term="PH"/>
+    <published>2026-12-06T00:00:00.000Z</published>
+  </entry>
+  <entry>
     <title type="text">PH今日热榜 | 2026-12-05</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-05.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-05.html"/>
-    <updated>2026-12-07T21:17:47.104Z</updated>
+    <updated>2026-12-08T19:58:34.159Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-clipjack"><span></span></a><a href="https://www.producthunt.com/products/clipjack" target="_blank" rel="noopener noreferrer">TOP1    Clipjack</a></h2>
 <p><img src="https://ph-files.imgix.net/fd353479-ba67-4f91-9960-991817b87c12.gif?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Clipjack" loading="lazy"><br><br>
 <strong>【标语】</strong>：Turn GTA VI streams into clips people replay<br>
@@ -38,7 +63,7 @@
     <title type="text">PH今日热榜 | 2026-12-04</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-04.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-04.html"/>
-    <updated>2026-12-07T21:17:47.123Z</updated>
+    <updated>2026-12-08T19:58:34.169Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-soduwork"><span></span></a><a href="https://www.producthunt.com/products/soduwork" target="_blank" rel="noopener noreferrer">TOP1    SoduWork</a></h2>
 <p><img src="https://ph-files.imgix.net/aaff40e1-0b91-4cb6-8d43-21c7ff2422b0.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="SoduWork" loading="lazy"><br><br>
 <strong>【标语】</strong>：AI that works for every role<br>
@@ -63,7 +88,7 @@
     <title type="text">PH今日热榜 | 2026-12-03</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-03.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-03.html"/>
-    <updated>2026-12-07T21:17:47.139Z</updated>
+    <updated>2026-12-08T19:58:34.184Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-hicreator"><span></span></a><a href="https://www.producthunt.com/products/hicreator" target="_blank" rel="noopener noreferrer">TOP1    hiCreator</a></h2>
 <p><img src="https://ph-files.imgix.net/a9e830af-bfe0-4128-af3f-a57ca8849157.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="hiCreator" loading="lazy"><br><br>
 <strong>【标语】</strong>：Turn a product link into a signed influencer campaign<br>
@@ -88,7 +113,7 @@
     <title type="text">PH今日热榜 | 2026-12-02</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-02.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-02.html"/>
-    <updated>2026-12-07T21:17:47.149Z</updated>
+    <updated>2026-12-08T19:58:34.198Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-wellows-2-0"><span></span></a><a href="https://www.producthunt.com/products/wellows-3" target="_blank" rel="noopener noreferrer">TOP1    Wellows 2.0</a></h2>
 <p><img src="https://ph-files.imgix.net/375a6310-6a36-469f-9b3e-b01c778f2740.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Wellows 2.0" loading="lazy"><br><br>
 <strong>【标语】</strong>：Get cited in ChatGPT and Google AI, and stay cited<br>
@@ -113,7 +138,7 @@
     <title type="text">PH今日热榜 | 2026-12-01</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-01.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-01.html"/>
-    <updated>2026-12-07T21:17:47.168Z</updated>
+    <updated>2026-12-08T19:58:34.207Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-obvious"><span></span></a><a href="https://www.producthunt.com/products/obvious" target="_blank" rel="noopener noreferrer">TOP1    Obvious</a></h2>
 <p><img src="https://ph-files.imgix.net/7a0a80cc-1d66-4d1f-8666-6b75bf7183d5.gif?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Obvious" loading="lazy"><br><br>
 <strong>【标语】</strong>：Build your dream software factory<br>
@@ -138,7 +163,7 @@
     <title type="text">PH今日热榜 | 2026-11-29</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-11-29.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-11-29.html"/>
-    <updated>2026-12-07T21:17:47.183Z</updated>
+    <updated>2026-12-08T19:58:34.222Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-voice-cursor"><span></span></a><a href="https://www.producthunt.com/products/voice-cursor" target="_blank" rel="noopener noreferrer">TOP1    Voice Cursor</a></h2>
 <p><img src="https://ph-files.imgix.net/6ad5e431-332a-4a66-8f73-376d1ca227c6.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Voice Cursor" loading="lazy"><br><br>
 <strong>【标语】</strong>：Speak to your computer. It handles the rest<br>
@@ -163,7 +188,7 @@
     <title type="text">PH今日热榜 | 2026-11-28</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-11-28.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-11-28.html"/>
-    <updated>2026-12-07T21:17:47.192Z</updated>
+    <updated>2026-12-08T19:58:34.232Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-overads-io"><span></span></a><a href="https://www.producthunt.com/products/overads-io" target="_blank" rel="noopener noreferrer">TOP1    overads.io</a></h2>
 <p><img src="https://ph-files.imgix.net/0780240c-2cbe-4e25-bdd5-b842aa3c3c11.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="overads.io" loading="lazy"><br><br>
 <strong>【标语】</strong>：Marketing and GTM that run while you sleep<br>
@@ -188,7 +213,7 @@
     <title type="text">PH今日热榜 | 2026-11-27</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-11-27.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-11-27.html"/>
-    <updated>2026-12-07T21:17:47.207Z</updated>
+    <updated>2026-12-08T19:58:34.247Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-wizstar-r1"><span></span></a><a href="https://www.producthunt.com/products/wizstar" target="_blank" rel="noopener noreferrer">TOP1    Wizstar R1</a></h2>
 <p><img src="https://ph-files.imgix.net/3e1ca6ec-c247-4aa6-bbf9-5d3eec4fd9d2.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Wizstar R1" loading="lazy"><br><br>
 <strong>【标语】</strong>：Seedance 2.0-level product videos at a lower cost<br>
@@ -213,7 +238,7 @@
     <title type="text">PH今日热榜 | 2026-11-26</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-11-26.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-11-26.html"/>
-    <updated>2026-12-07T21:17:47.218Z</updated>
+    <updated>2026-12-08T19:58:34.262Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-hub"><span></span></a><a href="https://www.producthunt.com/products/hub-20" target="_blank" rel="noopener noreferrer">TOP1    Hub</a></h2>
 <p><img src="https://ph-files.imgix.net/launch-image-uploads/37db94e3-5648-4389-9b04-08fec8a2a075/fee29ad8544eee167257a2215762dc1217ba97c5127fab033ef102a8dadb876f.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Hub" loading="lazy"><br><br>
 <strong>【标语】</strong>：Run 100 Claude Code or Codex sessions like 5<br>
@@ -233,30 +258,5 @@
 ]]></content>
     <category term="PH"/>
     <published>2026-11-26T00:00:00.000Z</published>
-  </entry>
-  <entry>
-    <title type="text">PH今日热榜 | 2026-11-25</title>
-    <id>https://github.camscanner.top/daily/posts/PH-daily-2026-11-25.html</id>
-    <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-11-25.html"/>
-    <updated>2026-12-07T21:17:47.232Z</updated>
-    <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-myclaw-3-0"><span></span></a><a href="https://www.producthunt.com/products/myclaw-3-0" target="_blank" rel="noopener noreferrer">TOP1    MyClaw 3.0</a></h2>
-<p><img src="https://ph-files.imgix.net/f834d013-e2d5-4082-afed-4c8450160364.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="MyClaw 3.0" loading="lazy"><br><br>
-<strong>【标语】</strong>：Build an always-on AI team with shared memory<br>
-<strong>【介绍】</strong>：MyClaw lets you build your own AI team with OpenClaw, Claude Code, Codex, Hermes Agent, Pi, and more. Give each teammate its own role, tools, skills, and choice of 50+ models, with shared memory across your team. Your agents run on always-on cloud computers, use your apps, access data, and handle recurring tasks even when you're offline. Assign work from the web, Slack, Telegram, or WhatsApp. No server setup or lock-in to a single AI provider.<br>
-<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/I5P5AWTAYY2JLB" target="_blank" rel="noopener noreferrer">立即访问</a><br>
-<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/myclaw-3-0" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>]]></summary>
-    <content type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-myclaw-3-0"><span></span></a><a href="https://www.producthunt.com/products/myclaw-3-0" target="_blank" rel="noopener noreferrer">TOP1    MyClaw 3.0</a></h2>
-<p><img src="https://ph-files.imgix.net/f834d013-e2d5-4082-afed-4c8450160364.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="MyClaw 3.0" loading="lazy"><br><br>
-<strong>【标语】</strong>：Build an always-on AI team with shared memory<br>
-<strong>【介绍】</strong>：MyClaw lets you build your own AI team with OpenClaw, Claude Code, Codex, Hermes Agent, Pi, and more. Give each teammate its own role, tools, skills, and choice of 50+ models, with shared memory across your team. Your agents run on always-on cloud computers, use your apps, access data, and handle recurring tasks even when you're offline. Assign work from the web, Slack, Telegram, or WhatsApp. No server setup or lock-in to a single AI provider.<br>
-<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/I5P5AWTAYY2JLB" target="_blank" rel="noopener noreferrer">立即访问</a><br>
-<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/myclaw-3-0" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
-<p><strong>关键词</strong>：AI,team,your,always,shared,own<br>
-<strong>票数</strong>： 🔺334<br>
-<strong>是否精选</strong>：是<br>
-<strong>发布时间</strong>：2026年11月25日 PM04:01 (北京时间)<br><br></p>
-]]></content>
-    <category term="PH"/>
-    <published>2026-11-25T00:00:00.000Z</published>
   </entry>
 </feed>

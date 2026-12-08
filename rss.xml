@@ -6,11 +6,32 @@
     <link>https://github.camscanner.top/daily/</link>
     <description>每日追踪 Product Hunt 与 GitHub 热门项目，整理产品趋势、开源工具和效率应用。</description>
     <language>zh-CN</language>
-    <pubDate>Mon, 07 Dec 2026 21:17:47 GMT</pubDate>
-    <lastBuildDate>Mon, 07 Dec 2026 21:17:47 GMT</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 19:58:34 GMT</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 19:58:34 GMT</lastBuildDate>
     <generator>@vuepress/plugin-feed</generator>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
     <category>PH</category>
+    <item>
+      <title>PH今日热榜 | 2026-12-06</title>
+      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-06.html</link>
+      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-12-06.html</guid>
+      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-12-06</source>
+      <description>TOP1 Mira Mira 【标语】：The agent workspace for builders who can&amp;apos;t stop shipping 【介绍】：IDEs gave you autocomplete. ADEs gave you solo coding windows. Mira is the next-gen AI workspac...</description>
+      <category>PH</category>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-mira"><span></span></a><a href="https://www.producthunt.com/products/mirasim" target="_blank" rel="noopener noreferrer">TOP1    Mira</a></h2>
+<p><img src="https://ph-files.imgix.net/1dc5189d-7f7c-49c7-a361-7d26af50fc5c.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Mira" loading="lazy"><br><br>
+<strong>【标语】</strong>：The agent workspace for builders who can't stop shipping<br>
+<strong>【介绍】</strong>：IDEs gave you autocomplete. ADEs gave you solo coding windows. Mira is the next-gen AI workspace where you direct unlimited agents with AI triage and cross-session @-handoffs. Run all frontier models on one plan (up to 90% off from $10, or BYOK free). Go beyond code with all-in-one Agent Tools (35 platforms, 128 APIs, 60+ MCP; save $1,000+/mo). Work multiplayer with always-on cloud &amp; mobile approval, plain files on your disk, and 1-click Cursor, Orca T3 Code import.<br>
+<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/WXDVTHVEA6RQ4N" target="_blank" rel="noopener noreferrer">立即访问</a><br>
+<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/mirasim" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
+<p><strong>关键词</strong>：workspace,gave,AI,agent,builders,who<br>
+<strong>票数</strong>： 🔺345<br>
+<strong>是否精选</strong>：是<br>
+<strong>发布时间</strong>：2026年12月06日 PM04:01 (北京时间)<br><br></p>
+]]></content:encoded>
+      <enclosure url="https://ph-files.imgix.net/1dc5189d-7f7c-49c7-a361-7d26af50fc5c.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
+    </item>
     <item>
       <title>PH今日热榜 | 2026-12-05</title>
       <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-05.html</link>
@@ -199,27 +220,6 @@
 <strong>发布时间</strong>：2026年11月26日 PM04:01 (北京时间)<br><br></p>
 ]]></content:encoded>
       <enclosure url="https://ph-files.imgix.net/launch-image-uploads/37db94e3-5648-4389-9b04-08fec8a2a075/fee29ad8544eee167257a2215762dc1217ba97c5127fab033ef102a8dadb876f.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
-    </item>
-    <item>
-      <title>PH今日热榜 | 2026-11-25</title>
-      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-11-25.html</link>
-      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-11-25.html</guid>
-      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-11-25</source>
-      <description>TOP1 MyClaw 3.0 MyClaw 3.0 【标语】：Build an always-on AI team with shared memory 【介绍】：MyClaw lets you build your own AI team with OpenClaw, Claude Code, Codex, Hermes Agent, Pi, an...</description>
-      <category>PH</category>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-myclaw-3-0"><span></span></a><a href="https://www.producthunt.com/products/myclaw-3-0" target="_blank" rel="noopener noreferrer">TOP1    MyClaw 3.0</a></h2>
-<p><img src="https://ph-files.imgix.net/f834d013-e2d5-4082-afed-4c8450160364.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="MyClaw 3.0" loading="lazy"><br><br>
-<strong>【标语】</strong>：Build an always-on AI team with shared memory<br>
-<strong>【介绍】</strong>：MyClaw lets you build your own AI team with OpenClaw, Claude Code, Codex, Hermes Agent, Pi, and more. Give each teammate its own role, tools, skills, and choice of 50+ models, with shared memory across your team. Your agents run on always-on cloud computers, use your apps, access data, and handle recurring tasks even when you're offline. Assign work from the web, Slack, Telegram, or WhatsApp. No server setup or lock-in to a single AI provider.<br>
-<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/I5P5AWTAYY2JLB" target="_blank" rel="noopener noreferrer">立即访问</a><br>
-<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/myclaw-3-0" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
-<p><strong>关键词</strong>：AI,team,your,always,shared,own<br>
-<strong>票数</strong>： 🔺334<br>
-<strong>是否精选</strong>：是<br>
-<strong>发布时间</strong>：2026年11月25日 PM04:01 (北京时间)<br><br></p>
-]]></content:encoded>
-      <enclosure url="https://ph-files.imgix.net/f834d013-e2d5-4082-afed-4c8450160364.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
     </item>
   </channel>
 </rss>
