@@ -6,11 +6,32 @@
     <link>https://github.camscanner.top/daily/</link>
     <description>每日追踪 Product Hunt 与 GitHub 热门项目，整理产品趋势、开源工具和效率应用。</description>
     <language>zh-CN</language>
-    <pubDate>Sat, 12 Dec 2026 01:02:44 GMT</pubDate>
-    <lastBuildDate>Sat, 12 Dec 2026 01:02:44 GMT</lastBuildDate>
+    <pubDate>Sat, 12 Dec 2026 23:36:40 GMT</pubDate>
+    <lastBuildDate>Sat, 12 Dec 2026 23:36:40 GMT</lastBuildDate>
     <generator>@vuepress/plugin-feed</generator>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
     <category>PH</category>
+    <item>
+      <title>PH今日热榜 | 2026-12-11</title>
+      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-11.html</link>
+      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-12-11.html</guid>
+      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-12-11</source>
+      <description>TOP1 Altertable.ai Altertable.ai 【标语】：The agentic platform that puts your company data to work 【介绍】：Altertable is an AI-native data platform built on DuckDB for agents, apps, an...</description>
+      <category>PH</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-altertable-ai"><span></span></a><a href="https://www.producthunt.com/products/altertable" target="_blank" rel="noopener noreferrer">TOP1    Altertable.ai</a></h2>
+<p><img src="https://ph-files.imgix.net/ddbd6c94-a467-4b4a-a700-521ac7c22841.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Altertable.ai" loading="lazy"><br><br>
+<strong>【标语】</strong>：The agentic platform that puts your company data to work<br>
+<strong>【介绍】</strong>：Altertable is an AI-native data platform built on DuckDB for agents, apps, and humans. Ingest records and files through SQL, APIs, or existing pipelines. Capture product events with SDKs, and send logs, traces, and metrics through OpenTelemetry. Federate queries across your databases, warehouses, and S3 buckets, leaving the data where it lives. Join ingested and external data with the same SQL engine. Add metrics, semantic models, and docs as shared context for agents and humans.<br>
+<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/KW7LJOPS65CTLO" target="_blank" rel="noopener noreferrer">立即访问</a><br>
+<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/altertable" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
+<p><strong>关键词</strong>：data,platform,your,agents,humans,through<br>
+<strong>票数</strong>： 🔺311<br>
+<strong>是否精选</strong>：是<br>
+<strong>发布时间</strong>：2026年12月11日 PM04:01 (北京时间)<br><br></p>
+]]></content:encoded>
+      <enclosure url="https://ph-files.imgix.net/ddbd6c94-a467-4b4a-a700-521ac7c22841.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
+    </item>
     <item>
       <title>PH今日热榜 | 2026-12-10</title>
       <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-10.html</link>
@@ -199,27 +220,6 @@
 <strong>发布时间</strong>：2026年12月01日 PM04:01 (北京时间)<br><br></p>
 ]]></content:encoded>
       <enclosure url="https://ph-files.imgix.net/7a0a80cc-1d66-4d1f-8666-6b75bf7183d5.gif?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
-    </item>
-    <item>
-      <title>PH今日热榜 | 2026-11-29</title>
-      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-11-29.html</link>
-      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-11-29.html</guid>
-      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-11-29</source>
-      <description>TOP1 Voice Cursor Voice Cursor 【标语】：Speak to your computer. It handles the rest 【介绍】：Voice Cursor is a voice interface for your computer. It turns speech into clean, formatted t...</description>
-      <category>PH</category>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-voice-cursor"><span></span></a><a href="https://www.producthunt.com/products/voice-cursor" target="_blank" rel="noopener noreferrer">TOP1    Voice Cursor</a></h2>
-<p><img src="https://ph-files.imgix.net/6ad5e431-332a-4a66-8f73-376d1ca227c6.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Voice Cursor" loading="lazy"><br><br>
-<strong>【标语】</strong>：Speak to your computer. It handles the rest<br>
-<strong>【介绍】</strong>：Voice Cursor is a voice interface for your computer. It turns speech into clean, formatted text, lets you edit by voice, fills in saved details, and learns from your spelling corrections. With Action Mode, say what you want done, and Voice Cursor will work out the steps, carry them out across your connected apps, and show you the result.<br>
-<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/LSZGQIHIANAIL3" target="_blank" rel="noopener noreferrer">立即访问</a><br>
-<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/voice-cursor" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
-<p><strong>关键词</strong>：your,computer,Cursor,voice,out,Speak<br>
-<strong>票数</strong>： 🔺348<br>
-<strong>是否精选</strong>：是<br>
-<strong>发布时间</strong>：2026年11月29日 PM04:01 (北京时间)<br><br></p>
-]]></content:encoded>
-      <enclosure url="https://ph-files.imgix.net/6ad5e431-332a-4a66-8f73-376d1ca227c6.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
     </item>
   </channel>
 </rss>
