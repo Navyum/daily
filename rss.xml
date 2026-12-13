@@ -6,8 +6,8 @@
     <link>https://github.camscanner.top/daily/</link>
     <description>每日追踪 Product Hunt 与 GitHub 热门项目，整理产品趋势、开源工具和效率应用。</description>
     <language>zh-CN</language>
-    <pubDate>Sat, 12 Dec 2026 23:36:40 GMT</pubDate>
-    <lastBuildDate>Sat, 12 Dec 2026 23:36:40 GMT</lastBuildDate>
+    <pubDate>Sun, 13 Dec 2026 23:24:20 GMT</pubDate>
+    <lastBuildDate>Sun, 13 Dec 2026 23:24:20 GMT</lastBuildDate>
     <generator>@vuepress/plugin-feed</generator>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
     <category>PH</category>
@@ -16,21 +16,21 @@
       <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-11.html</link>
       <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-12-11.html</guid>
       <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-12-11</source>
-      <description>TOP1 Altertable.ai Altertable.ai 【标语】：The agentic platform that puts your company data to work 【介绍】：Altertable is an AI-native data platform built on DuckDB for agents, apps, an...</description>
+      <description>TOP1 Claude Duet Claude Duet 【标语】：Proactive AI agent for work 【介绍】：Make room for your best work with Claude Duet. It&amp;apos;s a proactive agent that comes to you first. Throughout the ...</description>
       <category>PH</category>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-altertable-ai"><span></span></a><a href="https://www.producthunt.com/products/altertable" target="_blank" rel="noopener noreferrer">TOP1    Altertable.ai</a></h2>
-<p><img src="https://ph-files.imgix.net/ddbd6c94-a467-4b4a-a700-521ac7c22841.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Altertable.ai" loading="lazy"><br><br>
-<strong>【标语】</strong>：The agentic platform that puts your company data to work<br>
-<strong>【介绍】</strong>：Altertable is an AI-native data platform built on DuckDB for agents, apps, and humans. Ingest records and files through SQL, APIs, or existing pipelines. Capture product events with SDKs, and send logs, traces, and metrics through OpenTelemetry. Federate queries across your databases, warehouses, and S3 buckets, leaving the data where it lives. Join ingested and external data with the same SQL engine. Add metrics, semantic models, and docs as shared context for agents and humans.<br>
-<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/KW7LJOPS65CTLO" target="_blank" rel="noopener noreferrer">立即访问</a><br>
-<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/altertable" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
-<p><strong>关键词</strong>：data,platform,your,agents,humans,through<br>
-<strong>票数</strong>： 🔺311<br>
+      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-claude-duet"><span></span></a><a href="https://www.producthunt.com/products/claude" target="_blank" rel="noopener noreferrer">TOP1    Claude Duet</a></h2>
+<p><img src="https://ph-files.imgix.net/616f69a5-486c-475d-9330-ef7bbf0ed29c.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Claude Duet" loading="lazy"><br><br>
+<strong>【标语】</strong>：Proactive AI agent for work<br>
+<strong>【介绍】</strong>：Make room for your best work with Claude Duet. It's a proactive agent that comes to you first. Throughout the day, it checks connected tools like your email and calendar and picks up tasks before you ask. It has its own computer in the cloud, so it can keep working while you're away. Now out of research preview and available as a standalone app in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.<br>
+<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/VCVVGHYYKJ5L4S" target="_blank" rel="noopener noreferrer">立即访问</a><br>
+<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/claude" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
+<p><strong>关键词</strong>：agent,your,working,re,Proactive,AI<br>
+<strong>票数</strong>： 🔺382<br>
 <strong>是否精选</strong>：是<br>
 <strong>发布时间</strong>：2026年12月11日 PM04:01 (北京时间)<br><br></p>
 ]]></content:encoded>
-      <enclosure url="https://ph-files.imgix.net/ddbd6c94-a467-4b4a-a700-521ac7c22841.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
+      <enclosure url="https://ph-files.imgix.net/616f69a5-486c-475d-9330-ef7bbf0ed29c.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
     </item>
     <item>
       <title>PH今日热榜 | 2026-12-10</title>
