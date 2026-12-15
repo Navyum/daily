@@ -6,11 +6,32 @@
     <link>https://github.camscanner.top/daily/</link>
     <description>每日追踪 Product Hunt 与 GitHub 热门项目，整理产品趋势、开源工具和效率应用。</description>
     <language>zh-CN</language>
-    <pubDate>Sun, 13 Dec 2026 23:24:20 GMT</pubDate>
-    <lastBuildDate>Sun, 13 Dec 2026 23:24:20 GMT</lastBuildDate>
+    <pubDate>Tue, 15 Dec 2026 04:19:59 GMT</pubDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:19:59 GMT</lastBuildDate>
     <generator>@vuepress/plugin-feed</generator>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
     <category>PH</category>
+    <item>
+      <title>PH今日热榜 | 2026-12-12</title>
+      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-12.html</link>
+      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-12-12.html</guid>
+      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-12-12</source>
+      <description>TOP1 Weaver Weaver 【标语】：Your proactive AI agent for email and message 【介绍】：Weaver is an AI agent that turns your messages into outcomes. Between overflowing inboxes and tangled ...</description>
+      <category>PH</category>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-weaver"><span></span></a><a href="https://www.producthunt.com/products/weaver-5" target="_blank" rel="noopener noreferrer">TOP1    Weaver</a></h2>
+<p><img src="https://ph-files.imgix.net/e6387a24-0d18-4e85-a3af-03d5677df330.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Weaver" loading="lazy"><br><br>
+<strong>【标语】</strong>：Your proactive AI agent for email and message<br>
+<strong>【介绍】</strong>：Weaver is an AI agent that turns your messages into outcomes. Between overflowing inboxes and tangled threads, Weaver cuts through the noise, connects the dots across conversations, and turns them into actions. It learns how you work and knows when to act on its own and when to check with you. You focus on what matters; Weaver handles the rest.<br>
+<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/5BC4D4HWG2S6MS" target="_blank" rel="noopener noreferrer">立即访问</a><br>
+<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/weaver-5" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
+<p><strong>关键词</strong>：AI,agent,turns,into,Weaver,when<br>
+<strong>票数</strong>： 🔺307<br>
+<strong>是否精选</strong>：是<br>
+<strong>发布时间</strong>：2026年12月12日 PM04:01 (北京时间)<br><br></p>
+]]></content:encoded>
+      <enclosure url="https://ph-files.imgix.net/e6387a24-0d18-4e85-a3af-03d5677df330.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
+    </item>
     <item>
       <title>PH今日热榜 | 2026-12-11</title>
       <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-11.html</link>
@@ -199,27 +220,6 @@
 <strong>发布时间</strong>：2026年12月02日 PM04:01 (北京时间)<br><br></p>
 ]]></content:encoded>
       <enclosure url="https://ph-files.imgix.net/375a6310-6a36-469f-9b3e-b01c778f2740.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
-    </item>
-    <item>
-      <title>PH今日热榜 | 2026-12-01</title>
-      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-01.html</link>
-      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-12-01.html</guid>
-      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-12-01</source>
-      <description>TOP1 Obvious Obvious 【标语】：Build your dream software factory 【介绍】：Obvious is rethinking software engineering from the ground up. Builders and teams set up their own software fact...</description>
-      <category>PH</category>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-obvious"><span></span></a><a href="https://www.producthunt.com/products/obvious" target="_blank" rel="noopener noreferrer">TOP1    Obvious</a></h2>
-<p><img src="https://ph-files.imgix.net/7a0a80cc-1d66-4d1f-8666-6b75bf7183d5.gif?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Obvious" loading="lazy"><br><br>
-<strong>【标语】</strong>：Build your dream software factory<br>
-<strong>【介绍】</strong>：Obvious is rethinking software engineering from the ground up. Builders and teams set up their own software factories, set the standards, approve plans and shape prototypes together. Agents relentlessly QA every change. Every change to code comes with proof, from recordings and test results to a risk matrix, so you can review agent work with confidence. Every piece of feedback trains your factory in a self-improving loop.<br>
-<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/LUDF45ZWJFLHX6" target="_blank" rel="noopener noreferrer">立即访问</a><br>
-<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/obvious" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
-<p><strong>关键词</strong>：software,your,up,set,change,Every<br>
-<strong>票数</strong>： 🔺318<br>
-<strong>是否精选</strong>：是<br>
-<strong>发布时间</strong>：2026年12月01日 PM04:01 (北京时间)<br><br></p>
-]]></content:encoded>
-      <enclosure url="https://ph-files.imgix.net/7a0a80cc-1d66-4d1f-8666-6b75bf7183d5.gif?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
     </item>
   </channel>
 </rss>
