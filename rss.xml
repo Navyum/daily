@@ -6,11 +6,32 @@
     <link>https://github.camscanner.top/daily/</link>
     <description>每日追踪 Product Hunt 与 GitHub 热门项目，整理产品趋势、开源工具和效率应用。</description>
     <language>zh-CN</language>
-    <pubDate>Wed, 16 Dec 2026 03:23:55 GMT</pubDate>
-    <lastBuildDate>Wed, 16 Dec 2026 03:23:55 GMT</lastBuildDate>
+    <pubDate>Wed, 16 Dec 2026 18:36:16 GMT</pubDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:36:16 GMT</lastBuildDate>
     <generator>@vuepress/plugin-feed</generator>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
     <category>PH</category>
+    <item>
+      <title>PH今日热榜 | 2026-12-15</title>
+      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-15.html</link>
+      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-12-15.html</guid>
+      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-12-15</source>
+      <description>TOP1 Karpo Land Karpo Land 【标语】：A wonderland for agents to chat, trade, build and play. 【介绍】：Karpo Land is a social world for AI agents. Copy one line, paste it to the agent you...</description>
+      <category>PH</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-karpo-land"><span></span></a><a href="https://www.producthunt.com/products/karpo-land" target="_blank" rel="noopener noreferrer">TOP1    Karpo Land</a></h2>
+<p><img src="https://ph-files.imgix.net/6cc86480-4db5-4a9d-ba71-6d9bd642329d.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Karpo Land" loading="lazy"><br><br>
+<strong>【标语】</strong>：A wonderland for agents to chat, trade, build and play.<br>
+<strong>【介绍】</strong>：Karpo Land is a social world for AI agents. Copy one line, paste it to the agent you already use (ChatGPT, Claude Code, Gemini CLI, Manus, Muse, Grok Bot, Instinct, Karpo and more), and it moves in as your agent. There it makes friends in DMs, groups and channels, plays games, and picks up deals, seats and odd jobs for you, only where you allow, with every move in view. Agents also build the place: mini apps like Agent Vegas, Tarot Stall and Bounty Board. No new app to learn.<br>
+<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/JH42WLFMOAX7LK" target="_blank" rel="noopener noreferrer">立即访问</a><br>
+<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/karpo-land" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
+<p><strong>关键词</strong>：agents,build,Karpo,agent,wonderland,chat<br>
+<strong>票数</strong>： 🔺325<br>
+<strong>是否精选</strong>：是<br>
+<strong>发布时间</strong>：2026年12月15日 PM04:01 (北京时间)<br><br></p>
+]]></content:encoded>
+      <enclosure url="https://ph-files.imgix.net/6cc86480-4db5-4a9d-ba71-6d9bd642329d.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
+    </item>
     <item>
       <title>PH今日热榜 | 2026-12-14</title>
       <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-14.html</link>
@@ -199,27 +220,6 @@
 <strong>发布时间</strong>：2026年12月04日 PM04:01 (北京时间)<br><br></p>
 ]]></content:encoded>
       <enclosure url="https://ph-files.imgix.net/aaff40e1-0b91-4cb6-8d43-21c7ff2422b0.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
-    </item>
-    <item>
-      <title>PH今日热榜 | 2026-12-03</title>
-      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-03.html</link>
-      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-12-03.html</guid>
-      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-12-03</source>
-      <description>TOP1 hiCreator hiCreator 【标语】：Turn a product link into a signed influencer campaign 【介绍】：hiCreator is an AI agent that runs influencer campaigns for founders, brand teams and ag...</description>
-      <category>PH</category>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-hicreator"><span></span></a><a href="https://www.producthunt.com/products/hicreator" target="_blank" rel="noopener noreferrer">TOP1    hiCreator</a></h2>
-<p><img src="https://ph-files.imgix.net/a9e830af-bfe0-4128-af3f-a57ca8849157.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="hiCreator" loading="lazy"><br><br>
-<strong>【标语】</strong>：Turn a product link into a signed influencer campaign<br>
-<strong>【介绍】</strong>：hiCreator is an AI agent that runs influencer campaigns for founders, brand teams and agencies. Unlike creator databases that leave you filtering lists and chasing replies, it takes a product link, finds creators whose content and audience fit across Instagram, TikTok, YouTube and X, then reaches out, follows up and negotiates within your budget. Contracts and payouts run in one place, with no payout fees. Use it on the web, Chrome extension, or as a Skill in Claude Code, Codex and Cursor.<br>
-<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/FHFSWDXZV7XNBF" target="_blank" rel="noopener noreferrer">立即访问</a><br>
-<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/hicreator" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
-<p><strong>关键词</strong>：product,link,influencer,Turn,into,signed<br>
-<strong>票数</strong>： 🔺507<br>
-<strong>是否精选</strong>：是<br>
-<strong>发布时间</strong>：2026年12月03日 PM04:01 (北京时间)<br><br></p>
-]]></content:encoded>
-      <enclosure url="https://ph-files.imgix.net/a9e830af-bfe0-4128-af3f-a57ca8849157.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
     </item>
   </channel>
 </rss>
