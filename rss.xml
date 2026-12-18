@@ -6,11 +6,32 @@
     <link>https://github.camscanner.top/daily/</link>
     <description>每日追踪 Product Hunt 与 GitHub 热门项目，整理产品趋势、开源工具和效率应用。</description>
     <language>zh-CN</language>
-    <pubDate>Thu, 17 Dec 2026 14:48:45 GMT</pubDate>
-    <lastBuildDate>Thu, 17 Dec 2026 14:48:45 GMT</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 14:36:54 GMT</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:36:54 GMT</lastBuildDate>
     <generator>@vuepress/plugin-feed</generator>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
     <category>PH</category>
+    <item>
+      <title>PH今日热榜 | 2026-12-16</title>
+      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-16.html</link>
+      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-12-16.html</guid>
+      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-12-16</source>
+      <description>TOP1 G-MOS G-MOS 【标语】：Create self-updating ad creatives from your product feed 【介绍】：G-MOS Creative Editor automates branded creative production across entire product catalogs. U...</description>
+      <category>PH</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-g-mos"><span></span></a><a href="https://www.producthunt.com/products/g-mos" target="_blank" rel="noopener noreferrer">TOP1    G-MOS</a></h2>
+<p><img src="https://ph-files.imgix.net/launch-image-uploads/c0136a95-bfca-4e5b-ae7c-d0145759c19b/05242eac8b28272e02725f826f7c1f3a3457a8a32db0d4b17b00dc83d439a894.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="G-MOS" loading="lazy"><br><br>
+<strong>【标语】</strong>：Create self-updating ad creatives from your product feed<br>
+<strong>【介绍】</strong>：G-MOS Creative Editor automates branded creative production across entire product catalogs. Use product feed fields in your designs, calculate discounts automatically, and set rules for when badges or other elements appear. Assign different designs to product groups and automatically update creatives as feed data changes. Export enriched product feeds for campaigns across Meta, Pinterest, TikTok, Snapchat, Reddit, email marketing and more.<br>
+<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/MXFWOO4UVRHBAY" target="_blank" rel="noopener noreferrer">立即访问</a><br>
+<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/g-mos" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
+<p><strong>关键词</strong>：product,creatives,your,across,feed,designs<br>
+<strong>票数</strong>： 🔺368<br>
+<strong>是否精选</strong>：是<br>
+<strong>发布时间</strong>：2026年12月16日 PM04:01 (北京时间)<br><br></p>
+]]></content:encoded>
+      <enclosure url="https://ph-files.imgix.net/launch-image-uploads/c0136a95-bfca-4e5b-ae7c-d0145759c19b/05242eac8b28272e02725f826f7c1f3a3457a8a32db0d4b17b00dc83d439a894.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
+    </item>
     <item>
       <title>PH今日热榜 | 2026-12-15</title>
       <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-15.html</link>
@@ -199,27 +220,6 @@
 <strong>发布时间</strong>：2026年12月05日 PM04:01 (北京时间)<br><br></p>
 ]]></content:encoded>
       <enclosure url="https://ph-files.imgix.net/fd353479-ba67-4f91-9960-991817b87c12.gif?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
-    </item>
-    <item>
-      <title>PH今日热榜 | 2026-12-04</title>
-      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-04.html</link>
-      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-12-04.html</guid>
-      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-12-04</source>
-      <description>TOP1 SoduWork SoduWork 【标语】：AI that works for every role 【介绍】：SoduWork is an open-source workspace where people set the standard and AI agents do the work. Assign tasks to AI li...</description>
-      <category>PH</category>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-soduwork"><span></span></a><a href="https://www.producthunt.com/products/soduwork" target="_blank" rel="noopener noreferrer">TOP1    SoduWork</a></h2>
-<p><img src="https://ph-files.imgix.net/aaff40e1-0b91-4cb6-8d43-21c7ff2422b0.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="SoduWork" loading="lazy"><br><br>
-<strong>【标语】</strong>：AI that works for every role<br>
-<strong>【介绍】</strong>：SoduWork is an open-source workspace where people set the standard and AI agents do the work. Assign tasks to AI like a teammate: write the goal and acceptance criteria, AI plans, executes, and shows its work. You approve at human checkpoints, and every deliverable is signed off against evidence. Toggle 37+ work skills into any chat, plug in the AI agents you already use, and keep every action on the record. Free and open source (MIT). Now in public beta.<br>
-<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/ZY3GAZ4OGNA62R" target="_blank" rel="noopener noreferrer">立即访问</a><br>
-<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/soduwork" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
-<p><strong>关键词</strong>：AI,every,work,open,source,agents<br>
-<strong>票数</strong>： 🔺397<br>
-<strong>是否精选</strong>：是<br>
-<strong>发布时间</strong>：2026年12月04日 PM04:01 (北京时间)<br><br></p>
-]]></content:encoded>
-      <enclosure url="https://ph-files.imgix.net/aaff40e1-0b91-4cb6-8d43-21c7ff2422b0.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
     </item>
   </channel>
 </rss>
