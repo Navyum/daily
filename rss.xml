@@ -6,11 +6,32 @@
     <link>https://github.camscanner.top/daily/</link>
     <description>每日追踪 Product Hunt 与 GitHub 热门项目，整理产品趋势、开源工具和效率应用。</description>
     <language>zh-CN</language>
-    <pubDate>Sat, 19 Dec 2026 13:46:57 GMT</pubDate>
-    <lastBuildDate>Sat, 19 Dec 2026 13:46:57 GMT</lastBuildDate>
+    <pubDate>Sun, 20 Dec 2026 14:00:47 GMT</pubDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:00:47 GMT</lastBuildDate>
     <generator>@vuepress/plugin-feed</generator>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
     <category>PH</category>
+    <item>
+      <title>PH今日热榜 | 2026-12-18</title>
+      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-18.html</link>
+      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-12-18.html</guid>
+      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-12-18</source>
+      <description>TOP1 Agentcall Agentcall 【标语】：Your AI agents join meetings and speak 90+ languages 【介绍】：agentcall lets any AI agent join Google Meet, Zoom and Teams as a real participant. It li...</description>
+      <category>PH</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-agentcall"><span></span></a><a href="https://www.producthunt.com/products/agentcall-3" target="_blank" rel="noopener noreferrer">TOP1    Agentcall</a></h2>
+<p><img src="https://ph-files.imgix.net/17a22c67-c949-4a78-b565-2306a6ef576b.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Agentcall" loading="lazy"><br><br>
+<strong>【标语】</strong>：Your AI agents join meetings and speak 90+ languages<br>
+<strong>【介绍】</strong>：agentcall lets any AI agent join Google Meet, Zoom and Teams as a real participant. It listens and responds in real time in 90+ languages, shares its screen, presents and chats, all with the context your agent already has. Install it as a skill in Claude Code, Codex, Cursor or Gemini CLI, or build it into your product for sales calls, product demos, customer support and interviews.<br>
+<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/W36JT3JUS2R5LE" target="_blank" rel="noopener noreferrer">立即访问</a><br>
+<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/agentcall-3" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
+<p><strong>关键词</strong>：AI,join,90,agent,real,your<br>
+<strong>票数</strong>： 🔺395<br>
+<strong>是否精选</strong>：是<br>
+<strong>发布时间</strong>：2026年12月18日 PM04:01 (北京时间)<br><br></p>
+]]></content:encoded>
+      <enclosure url="https://ph-files.imgix.net/17a22c67-c949-4a78-b565-2306a6ef576b.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
+    </item>
     <item>
       <title>PH今日热榜 | 2026-12-17</title>
       <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-17.html</link>
@@ -199,27 +220,6 @@
 <strong>发布时间</strong>：2026年12月07日 PM04:01 (北京时间)<br><br></p>
 ]]></content:encoded>
       <enclosure url="https://ph-files.imgix.net/launch-image-uploads/10f202a6-a54e-43f2-b31b-675d51a09a03/8a2ae765d91af6952bb0d6036cc6b85709808b4ece962b6ba2f3b8c82c164065.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
-    </item>
-    <item>
-      <title>PH今日热榜 | 2026-12-06</title>
-      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-06.html</link>
-      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-12-06.html</guid>
-      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-12-06</source>
-      <description>TOP1 Mira Mira 【标语】：The agent workspace for builders who can&amp;apos;t stop shipping 【介绍】：IDEs gave you autocomplete. ADEs gave you solo coding windows. Mira is the next-gen AI workspac...</description>
-      <category>PH</category>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-mira"><span></span></a><a href="https://www.producthunt.com/products/mirasim" target="_blank" rel="noopener noreferrer">TOP1    Mira</a></h2>
-<p><img src="https://ph-files.imgix.net/1dc5189d-7f7c-49c7-a361-7d26af50fc5c.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Mira" loading="lazy"><br><br>
-<strong>【标语】</strong>：The agent workspace for builders who can't stop shipping<br>
-<strong>【介绍】</strong>：IDEs gave you autocomplete. ADEs gave you solo coding windows. Mira is the next-gen AI workspace where you direct unlimited agents with AI triage and cross-session @-handoffs. Run all frontier models on one plan (up to 90% off from $10, or BYOK free). Go beyond code with all-in-one Agent Tools (35 platforms, 128 APIs, 60+ MCP; save $1,000+/mo). Work multiplayer with always-on cloud &amp; mobile approval, plain files on your disk, and 1-click Cursor, Orca T3 Code import.<br>
-<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/WXDVTHVEA6RQ4N" target="_blank" rel="noopener noreferrer">立即访问</a><br>
-<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/mirasim" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
-<p><strong>关键词</strong>：workspace,gave,AI,agent,builders,who<br>
-<strong>票数</strong>： 🔺345<br>
-<strong>是否精选</strong>：是<br>
-<strong>发布时间</strong>：2026年12月06日 PM04:01 (北京时间)<br><br></p>
-]]></content:encoded>
-      <enclosure url="https://ph-files.imgix.net/1dc5189d-7f7c-49c7-a361-7d26af50fc5c.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
     </item>
   </channel>
 </rss>
