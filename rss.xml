@@ -6,11 +6,32 @@
     <link>https://github.camscanner.top/daily/</link>
     <description>每日追踪 Product Hunt 与 GitHub 热门项目，整理产品趋势、开源工具和效率应用。</description>
     <language>zh-CN</language>
-    <pubDate>Sun, 20 Dec 2026 14:00:47 GMT</pubDate>
-    <lastBuildDate>Sun, 20 Dec 2026 14:00:47 GMT</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 17:28:44 GMT</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:28:44 GMT</lastBuildDate>
     <generator>@vuepress/plugin-feed</generator>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
     <category>PH</category>
+    <item>
+      <title>PH今日热榜 | 2026-12-19</title>
+      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-19.html</link>
+      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-12-19.html</guid>
+      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-12-19</source>
+      <description>TOP1 polystatus.dev polystatus.dev 【标语】：A free status page for your site in seconds 【介绍】：Enter your domain to get a free status page. We’ll find your services, match your brand,...</description>
+      <category>PH</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-polystatus-dev"><span></span></a><a href="https://www.producthunt.com/products/polylane" target="_blank" rel="noopener noreferrer">TOP1    polystatus.dev</a></h2>
+<p><img src="https://ph-files.imgix.net/launch-image-uploads/b9036c27-6c20-4e3c-964f-2989517855fd/6dd250d56e592533c962b69c2a981188eca4caf0b75bef6fb0d97abb763d3c0b.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="polystatus.dev" loading="lazy"><br><br>
+<strong>【标语】</strong>：A free status page for your site in seconds<br>
+<strong>【介绍】</strong>：Enter your domain to get a free status page. We’ll find your services, match your brand, and check uptime. Claim your page to use your own domain.<br>
+<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/VNQ5F6XRC6JZBW" target="_blank" rel="noopener noreferrer">立即访问</a><br>
+<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/polylane" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
+<p><strong>关键词</strong>：your,page,free,status,domain,site<br>
+<strong>票数</strong>： 🔺214<br>
+<strong>是否精选</strong>：是<br>
+<strong>发布时间</strong>：2026年12月19日 PM04:01 (北京时间)<br><br></p>
+]]></content:encoded>
+      <enclosure url="https://ph-files.imgix.net/launch-image-uploads/b9036c27-6c20-4e3c-964f-2989517855fd/6dd250d56e592533c962b69c2a981188eca4caf0b75bef6fb0d97abb763d3c0b.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
+    </item>
     <item>
       <title>PH今日热榜 | 2026-12-18</title>
       <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-18.html</link>
@@ -199,27 +220,6 @@
 <strong>发布时间</strong>：2026年12月08日 PM04:01 (北京时间)<br><br></p>
 ]]></content:encoded>
       <enclosure url="https://ph-files.imgix.net/4e13d0d0-3ac2-47eb-b391-43cf6cfa6e68.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
-    </item>
-    <item>
-      <title>PH今日热榜 | 2026-12-07</title>
-      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-07.html</link>
-      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-12-07.html</guid>
-      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-12-07</source>
-      <description>TOP1 Featurebase Featurebase 【标语】：All your customer-facing tools in one place 【介绍】：Your support, docs, and feedback, finally in one app. Built for modern software teams. Feature...</description>
-      <category>PH</category>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-featurebase"><span></span></a><a href="https://www.producthunt.com/products/featurebase" target="_blank" rel="noopener noreferrer">TOP1    Featurebase</a></h2>
-<p><img src="https://ph-files.imgix.net/launch-image-uploads/10f202a6-a54e-43f2-b31b-675d51a09a03/8a2ae765d91af6952bb0d6036cc6b85709808b4ece962b6ba2f3b8c82c164065.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Featurebase" loading="lazy"><br><br>
-<strong>【标语】</strong>：All your customer-facing tools in one place<br>
-<strong>【介绍】</strong>：Your support, docs, and feedback, finally in one app. Built for modern software teams. Featurebase replaces Intercom, Mintlify, Customer.io, and Canny with one platform and one bill. Fibi AI Agent resolves up to 80% of support across 8+ channels, including chat, email, Slack, WhatsApp, and more. Your inbox, help center, API docs, feedback, product tours, and drip campaigns all run on the same customer data. Trusted by 1,700+ companies, including Polymarket, n8n, and Raycast. Free to start 💫<br>
-<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/G2VXGOS5L3NIUJ" target="_blank" rel="noopener noreferrer">立即访问</a><br>
-<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/featurebase" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
-<p><strong>关键词</strong>：customer,support,docs,feedback,including,your<br>
-<strong>票数</strong>： 🔺279<br>
-<strong>是否精选</strong>：是<br>
-<strong>发布时间</strong>：2026年12月07日 PM04:01 (北京时间)<br><br></p>
-]]></content:encoded>
-      <enclosure url="https://ph-files.imgix.net/launch-image-uploads/10f202a6-a54e-43f2-b31b-675d51a09a03/8a2ae765d91af6952bb0d6036cc6b85709808b4ece962b6ba2f3b8c82c164065.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
     </item>
   </channel>
 </rss>
