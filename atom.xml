@@ -4,16 +4,41 @@
   <title>DAYHACK</title>
   <subtitle>每日追踪 Product Hunt 与 GitHub 热门项目，整理产品趋势、开源工具和效率应用。</subtitle>
   <icon>https://github.camscanner.top/daily/favicon.ico</icon>
-  <updated>2026-12-23T15:26:42.981Z</updated>
+  <updated>2026-12-24T15:19:59.862Z</updated>
   <generator>@vuepress/plugin-feed</generator>
   <link rel="self" href="https://github.camscanner.top/daily/atom.xml"/>
   <link rel="alternate" href="https://github.camscanner.top/daily/"/>
   <category term="PH"/>
   <entry>
+    <title type="text">PH今日热榜 | 2026-12-22</title>
+    <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-22.html</id>
+    <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-22.html"/>
+    <updated>2026-12-24T15:19:59.863Z</updated>
+    <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-shop-honestly"><span></span></a><a href="https://www.producthunt.com/products/honestly" target="_blank" rel="noopener noreferrer">TOP1    Shop Honestly</a></h2>
+<p><img src="https://ph-files.imgix.net/0ba35110-d01e-44e8-989b-94dc65fa49f1.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Shop Honestly" loading="lazy"><br><br>
+<strong>【标语】</strong>：Honest reviews from social media, right where you shop<br>
+<strong>【介绍】</strong>：Trust is missing from online shopping. Shop Honestly is a free Chrome extension that brings real product opinions from Reddit, TikTok, YouTube &amp; Instagram to product pages. Ads, sponsored content, and AI-generated posts are labeled so you can find honest opinions in one click.<br>
+<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/D2SAZPHU7GOBYJ" target="_blank" rel="noopener noreferrer">立即访问</a><br>
+<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/honestly" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>]]></summary>
+    <content type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-shop-honestly"><span></span></a><a href="https://www.producthunt.com/products/honestly" target="_blank" rel="noopener noreferrer">TOP1    Shop Honestly</a></h2>
+<p><img src="https://ph-files.imgix.net/0ba35110-d01e-44e8-989b-94dc65fa49f1.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Shop Honestly" loading="lazy"><br><br>
+<strong>【标语】</strong>：Honest reviews from social media, right where you shop<br>
+<strong>【介绍】</strong>：Trust is missing from online shopping. Shop Honestly is a free Chrome extension that brings real product opinions from Reddit, TikTok, YouTube &amp; Instagram to product pages. Ads, sponsored content, and AI-generated posts are labeled so you can find honest opinions in one click.<br>
+<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/D2SAZPHU7GOBYJ" target="_blank" rel="noopener noreferrer">立即访问</a><br>
+<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/honestly" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
+<p><strong>关键词</strong>：product,opinions,Honest,reviews,social,media<br>
+<strong>票数</strong>： 🔺314<br>
+<strong>是否精选</strong>：是<br>
+<strong>发布时间</strong>：2026年12月22日 PM04:00 (北京时间)<br><br></p>
+]]></content>
+    <category term="PH"/>
+    <published>2026-12-22T00:00:00.000Z</published>
+  </entry>
+  <entry>
     <title type="text">PH今日热榜 | 2026-12-21</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-21.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-21.html"/>
-    <updated>2026-12-23T15:26:42.982Z</updated>
+    <updated>2026-12-24T15:19:59.875Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-take-take-take"><span></span></a><a href="https://www.producthunt.com/products/take-take-take" target="_blank" rel="noopener noreferrer">TOP1    Take Take Take</a></h2>
 <p><img src="https://ph-files.imgix.net/939834b3-344c-4d8e-8c16-006f82d338d3.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Take Take Take" loading="lazy"><br><br>
 <strong>【标语】</strong>：Play chess, improve your game, and share your journey<br>
@@ -38,7 +63,7 @@
     <title type="text">PH今日热榜 | 2026-12-20</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-20.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-20.html"/>
-    <updated>2026-12-23T15:26:42.998Z</updated>
+    <updated>2026-12-24T15:19:59.887Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-zizkadb"><span></span></a><a href="https://www.producthunt.com/products/zizka-ai" target="_blank" rel="noopener noreferrer">TOP1    ZizkaDB</a></h2>
 <p><img src="https://ph-files.imgix.net/2a94bf28-bedf-43cf-8cbe-36845f26c8c3.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="ZizkaDB" loading="lazy"><br><br>
 <strong>【标语】</strong>：Open-source compliance database for AI agents<br>
@@ -63,7 +88,7 @@
     <title type="text">PH今日热榜 | 2026-12-19</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-19.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-19.html"/>
-    <updated>2026-12-23T15:26:43.013Z</updated>
+    <updated>2026-12-24T15:19:59.894Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-polystatus-dev"><span></span></a><a href="https://www.producthunt.com/products/polylane" target="_blank" rel="noopener noreferrer">TOP1    polystatus.dev</a></h2>
 <p><img src="https://ph-files.imgix.net/launch-image-uploads/b9036c27-6c20-4e3c-964f-2989517855fd/6dd250d56e592533c962b69c2a981188eca4caf0b75bef6fb0d97abb763d3c0b.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="polystatus.dev" loading="lazy"><br><br>
 <strong>【标语】</strong>：A free status page for your site in seconds<br>
@@ -88,7 +113,7 @@
     <title type="text">PH今日热榜 | 2026-12-18</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-18.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-18.html"/>
-    <updated>2026-12-23T15:26:43.022Z</updated>
+    <updated>2026-12-24T15:19:59.905Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-agentcall"><span></span></a><a href="https://www.producthunt.com/products/agentcall-3" target="_blank" rel="noopener noreferrer">TOP1    Agentcall</a></h2>
 <p><img src="https://ph-files.imgix.net/17a22c67-c949-4a78-b565-2306a6ef576b.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Agentcall" loading="lazy"><br><br>
 <strong>【标语】</strong>：Your AI agents join meetings and speak 90+ languages<br>
@@ -113,7 +138,7 @@
     <title type="text">PH今日热榜 | 2026-12-17</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-17.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-17.html"/>
-    <updated>2026-12-23T15:26:43.040Z</updated>
+    <updated>2026-12-24T15:19:59.916Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-layerpx"><span></span></a><a href="https://www.producthunt.com/products/layer-4" target="_blank" rel="noopener noreferrer">TOP1    LayerPx</a></h2>
 <p><img src="https://ph-files.imgix.net/61f85307-1003-4b63-8860-9b4b408d80bf.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="LayerPx" loading="lazy"><br><br>
 <strong>【标语】</strong>：From messy ideas to a plan tree for solo or team work<br>
@@ -138,7 +163,7 @@
     <title type="text">PH今日热榜 | 2026-12-16</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-16.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-16.html"/>
-    <updated>2026-12-23T15:26:43.053Z</updated>
+    <updated>2026-12-24T15:19:59.923Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-g-mos"><span></span></a><a href="https://www.producthunt.com/products/g-mos" target="_blank" rel="noopener noreferrer">TOP1    G-MOS</a></h2>
 <p><img src="https://ph-files.imgix.net/launch-image-uploads/c0136a95-bfca-4e5b-ae7c-d0145759c19b/05242eac8b28272e02725f826f7c1f3a3457a8a32db0d4b17b00dc83d439a894.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="G-MOS" loading="lazy"><br><br>
 <strong>【标语】</strong>：Create self-updating ad creatives from your product feed<br>
@@ -163,7 +188,7 @@
     <title type="text">PH今日热榜 | 2026-12-15</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-15.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-15.html"/>
-    <updated>2026-12-23T15:26:43.061Z</updated>
+    <updated>2026-12-24T15:19:59.935Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-karpo-land"><span></span></a><a href="https://www.producthunt.com/products/karpo-land" target="_blank" rel="noopener noreferrer">TOP1    Karpo Land</a></h2>
 <p><img src="https://ph-files.imgix.net/6cc86480-4db5-4a9d-ba71-6d9bd642329d.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Karpo Land" loading="lazy"><br><br>
 <strong>【标语】</strong>：A wonderland for agents to chat, trade, build and play.<br>
@@ -188,7 +213,7 @@
     <title type="text">PH今日热榜 | 2026-12-14</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-14.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-14.html"/>
-    <updated>2026-12-23T15:26:43.076Z</updated>
+    <updated>2026-12-24T15:19:59.946Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-own-page-2-0"><span></span></a><a href="https://www.producthunt.com/products/own-page" target="_blank" rel="noopener noreferrer">TOP1    own.page 2.0</a></h2>
 <p><img src="https://ph-files.imgix.net/9655abf1-3018-4599-a393-8a04eb0b5ddd.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="own.page 2.0" loading="lazy"><br><br>
 <strong>【标语】</strong>：Paste one link. AI builds your bento link in bio<br>
@@ -213,7 +238,7 @@
     <title type="text">PH今日热榜 | 2026-12-12</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-12.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-12.html"/>
-    <updated>2026-12-23T15:26:43.088Z</updated>
+    <updated>2026-12-24T15:19:59.957Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-weaver"><span></span></a><a href="https://www.producthunt.com/products/weaver-5" target="_blank" rel="noopener noreferrer">TOP1    Weaver</a></h2>
 <p><img src="https://ph-files.imgix.net/e6387a24-0d18-4e85-a3af-03d5677df330.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Weaver" loading="lazy"><br><br>
 <strong>【标语】</strong>：Your proactive AI agent for email and message<br>
@@ -233,30 +258,5 @@
 ]]></content>
     <category term="PH"/>
     <published>2026-12-12T00:00:00.000Z</published>
-  </entry>
-  <entry>
-    <title type="text">PH今日热榜 | 2026-12-11</title>
-    <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-11.html</id>
-    <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-11.html"/>
-    <updated>2026-12-23T15:26:43.101Z</updated>
-    <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-claude-duet"><span></span></a><a href="https://www.producthunt.com/products/claude" target="_blank" rel="noopener noreferrer">TOP1    Claude Duet</a></h2>
-<p><img src="https://ph-files.imgix.net/616f69a5-486c-475d-9330-ef7bbf0ed29c.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Claude Duet" loading="lazy"><br><br>
-<strong>【标语】</strong>：Proactive AI agent for work<br>
-<strong>【介绍】</strong>：Make room for your best work with Claude Duet. It's a proactive agent that comes to you first. Throughout the day, it checks connected tools like your email and calendar and picks up tasks before you ask. It has its own computer in the cloud, so it can keep working while you're away. Now out of research preview and available as a standalone app in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.<br>
-<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/VCVVGHYYKJ5L4S" target="_blank" rel="noopener noreferrer">立即访问</a><br>
-<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/claude" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>]]></summary>
-    <content type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-claude-duet"><span></span></a><a href="https://www.producthunt.com/products/claude" target="_blank" rel="noopener noreferrer">TOP1    Claude Duet</a></h2>
-<p><img src="https://ph-files.imgix.net/616f69a5-486c-475d-9330-ef7bbf0ed29c.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Claude Duet" loading="lazy"><br><br>
-<strong>【标语】</strong>：Proactive AI agent for work<br>
-<strong>【介绍】</strong>：Make room for your best work with Claude Duet. It's a proactive agent that comes to you first. Throughout the day, it checks connected tools like your email and calendar and picks up tasks before you ask. It has its own computer in the cloud, so it can keep working while you're away. Now out of research preview and available as a standalone app in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.<br>
-<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/VCVVGHYYKJ5L4S" target="_blank" rel="noopener noreferrer">立即访问</a><br>
-<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/claude" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
-<p><strong>关键词</strong>：agent,your,working,re,Proactive,AI<br>
-<strong>票数</strong>： 🔺382<br>
-<strong>是否精选</strong>：是<br>
-<strong>发布时间</strong>：2026年12月11日 PM04:01 (北京时间)<br><br></p>
-]]></content>
-    <category term="PH"/>
-    <published>2026-12-11T00:00:00.000Z</published>
   </entry>
 </feed>
