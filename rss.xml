@@ -6,11 +6,32 @@
     <link>https://github.camscanner.top/daily/</link>
     <description>每日追踪 Product Hunt 与 GitHub 热门项目，整理产品趋势、开源工具和效率应用。</description>
     <language>zh-CN</language>
-    <pubDate>Fri, 25 Dec 2026 15:24:52 GMT</pubDate>
-    <lastBuildDate>Fri, 25 Dec 2026 15:24:52 GMT</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 14:38:25 GMT</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:38:25 GMT</lastBuildDate>
     <generator>@vuepress/plugin-feed</generator>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
     <category>PH</category>
+    <item>
+      <title>PH今日热榜 | 2026-12-24</title>
+      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-24.html</link>
+      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-12-24.html</guid>
+      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-12-24</source>
+      <description>TOP1 21st 21st 【标语】：Teach your coding agent your design taste 【介绍】：Save the apps, pages and components you like and say why. 21st keeps them as your project&amp;apos;s Taste, and your co...</description>
+      <category>PH</category>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-21st"><span></span></a><a href="https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers" target="_blank" rel="noopener noreferrer">TOP1    21st</a></h2>
+<p><img src="https://ph-files.imgix.net/9ecbe554-b51c-4b30-b723-122545e08d07.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="21st" loading="lazy"><br><br>
+<strong>【标语】</strong>：Teach your coding agent your design taste<br>
+<strong>【介绍】</strong>：Save the apps, pages and components you like and say why. 21st keeps them as your project's Taste, and your coding agent reads it before it designs. Find references in real products, compare directions on a canvas, pin a comment and get the next version. Works with Claude Code, Codex and Cursor. Free to start.<br>
+<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/PIV2M27CX4LS5Y" target="_blank" rel="noopener noreferrer">立即访问</a><br>
+<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
+<p><strong>关键词</strong>：your,coding,agent,Teach,design,tasteSave<br>
+<strong>票数</strong>： 🔺258<br>
+<strong>是否精选</strong>：是<br>
+<strong>发布时间</strong>：2026年12月24日 PM04:01 (北京时间)<br><br></p>
+]]></content:encoded>
+      <enclosure url="https://ph-files.imgix.net/9ecbe554-b51c-4b30-b723-122545e08d07.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
+    </item>
     <item>
       <title>PH今日热榜 | 2026-12-23</title>
       <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-23.html</link>
@@ -199,27 +220,6 @@
 <strong>发布时间</strong>：2026年12月15日 PM04:01 (北京时间)<br><br></p>
 ]]></content:encoded>
       <enclosure url="https://ph-files.imgix.net/6cc86480-4db5-4a9d-ba71-6d9bd642329d.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
-    </item>
-    <item>
-      <title>PH今日热榜 | 2026-12-14</title>
-      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-14.html</link>
-      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-12-14.html</guid>
-      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-12-14</source>
-      <description>TOP1 own.page 2.0 own.page 2.0 【标语】：Paste one link. AI builds your bento link in bio 【介绍】：Paste your social media, existing link-in-bio or website and get a ready page, made wit...</description>
-      <category>PH</category>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-own-page-2-0"><span></span></a><a href="https://www.producthunt.com/products/own-page" target="_blank" rel="noopener noreferrer">TOP1    own.page 2.0</a></h2>
-<p><img src="https://ph-files.imgix.net/9655abf1-3018-4599-a393-8a04eb0b5ddd.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="own.page 2.0" loading="lazy"><br><br>
-<strong>【标语】</strong>：Paste one link. AI builds your bento link in bio<br>
-<strong>【介绍】</strong>：Paste your social media, existing link-in-bio or website and get a ready page, made with AI in under a minute. Add widgets for what you want to achieve: win clients, grow your audience, sell your products and showcase your work. Put it in your bio, check your traffic, collect emails and use your own domain. Restyle it anytime with new bento tile styles, or just ask Claude or ChatGPT to edit it for you.<br>
-<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/AO6UXDQ3KE3FL5" target="_blank" rel="noopener noreferrer">立即访问</a><br>
-<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/own-page" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
-<p><strong>关键词</strong>：your,link,AI,bento,bio,Paste<br>
-<strong>票数</strong>： 🔺384<br>
-<strong>是否精选</strong>：是<br>
-<strong>发布时间</strong>：2026年12月14日 PM04:01 (北京时间)<br><br></p>
-]]></content:encoded>
-      <enclosure url="https://ph-files.imgix.net/9655abf1-3018-4599-a393-8a04eb0b5ddd.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
     </item>
   </channel>
 </rss>
