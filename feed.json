@@ -7,6 +7,20 @@
   "favicon": "https://github.camscanner.top/daily/favicon.ico",
   "items": [
     {
+      "title": "PH今日热榜 | 2026-12-28",
+      "url": "https://github.camscanner.top/daily/posts/PH-daily-2026-12-28.html",
+      "id": "https://github.camscanner.top/daily/posts/PH-daily-2026-12-28.html",
+      "summary": "TOP1 AI Engineering from Scratch AI Engineering from Scratch 【标语】：From neural nets to production AI in 542 free lessons 【介绍】：Build a neural network in Python before you touch Py...",
+      "content_html": "<h2><a class=\"header-anchor\" href=\"#top1-ai-engineering-from-scratch\"><span></span></a><a href=\"https://www.producthunt.com/products/ai-engineering-from-scratch\" target=\"_blank\" rel=\"noopener noreferrer\">TOP1    AI Engineering from Scratch</a></h2>\n<p><img src=\"https://ph-files.imgix.net/launch-image-uploads/e38be2af-fc41-41d9-b5b0-7627603d6073/50758742957c3ead14faea1597b52d6bc7caf7e1dd4ad1ec2c5feb35f3c8fe2d.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024\" alt=\"AI Engineering from Scratch\" loading=\"lazy\"><br><br>\n<strong>【标语】</strong>：From neural nets to production AI in 542 free lessons<br>\n<strong>【介绍】</strong>：Build a neural network in Python before you touch PyTorch. Then write a tokenizer, train a small GPT and build a coding agent that edits files and runs tests. The curriculum is free and open source, with 79 projects and six books. Run 452 lessons in your browser without signing up.<br>\n<strong>【官网】</strong>：<a href=\"https://www.producthunt.com/r/5GQDS7FAUM3QKJ\" target=\"_blank\" rel=\"noopener noreferrer\">立即访问</a><br>\n<strong>【Product Hunt】</strong>：<a href=\"https://www.producthunt.com/products/ai-engineering-from-scratch\" target=\"_blank\" rel=\"noopener noreferrer\">View on Product Hunt</a><br><br></p>\n<p><strong>关键词</strong>：neural,free,nets,production,AI,542<br>\n<strong>票数</strong>： 🔺250<br>\n<strong>是否精选</strong>：是<br>\n<strong>发布时间</strong>：2026年12月28日 PM04:01 (北京时间)<br><br></p>\n",
+      "image": "https://ph-files.imgix.net/launch-image-uploads/e38be2af-fc41-41d9-b5b0-7627603d6073/50758742957c3ead14faea1597b52d6bc7caf7e1dd4ad1ec2c5feb35f3c8fe2d.png?auto=format&fit=crop&frame=1&h=512&w=1024",
+      "date_published": "2026-12-28T00:00:00.000Z",
+      "date_modified": "2026-12-30T15:49:16.960Z",
+      "authors": [],
+      "tags": [
+        "PH"
+      ]
+    },
+    {
       "title": "PH今日热榜 | 2026-12-27",
       "url": "https://github.camscanner.top/daily/posts/PH-daily-2026-12-27.html",
       "id": "https://github.camscanner.top/daily/posts/PH-daily-2026-12-27.html",
@@ -14,7 +28,7 @@
       "content_html": "<h2><a class=\"header-anchor\" href=\"#top1-product-hunt-wrapped-2026\"><span></span></a><a href=\"https://www.producthunt.com/products/product-hunt-wrapped-2025\" target=\"_blank\" rel=\"noopener noreferrer\">TOP1    Product Hunt Wrapped 2026</a></h2>\n<p><img src=\"https://ph-files.imgix.net/mcp-draft-media/62f8f481-d356-4d67-9af5-27635a7bee9e.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024\" alt=\"Product Hunt Wrapped 2026\" loading=\"lazy\"><br><br>\n<strong>【标语】</strong>：Your year as a maker on Product Hunt, as a story<br>\n<strong>【介绍】</strong>：A year-in-review story for makers: your launches, votes, ranks, and a Maker Persona at the end. The 2026 edition uses Sign in with Product Hunt instead of a pasted token, works on your phone, counts only the year you pick, and compares it with 2025. Also new: persona rarity, how your persona changed since last year, your niche and launch rhythm, compare with a friend, a 2026 maker leaderboard, and sharing to X, LinkedIn and Threads.<br>\n<strong>【官网】</strong>：<a href=\"https://www.producthunt.com/r/RBRLMPFY7NCUV7\" target=\"_blank\" rel=\"noopener noreferrer\">立即访问</a><br>\n<strong>【Product Hunt】</strong>：<a href=\"https://www.producthunt.com/products/product-hunt-wrapped-2025\" target=\"_blank\" rel=\"noopener noreferrer\">View on Product Hunt</a><br><br></p>\n<p><strong>关键词</strong>：year,your,maker,Product,Hunt,2026<br>\n<strong>票数</strong>： 🔺246<br>\n<strong>是否精选</strong>：是<br>\n<strong>发布时间</strong>：2026年12月27日 PM04:00 (北京时间)<br><br></p>\n",
       "image": "https://ph-files.imgix.net/mcp-draft-media/62f8f481-d356-4d67-9af5-27635a7bee9e.jpeg?auto=format&fit=crop&frame=1&h=512&w=1024",
       "date_published": "2026-12-27T00:00:00.000Z",
-      "date_modified": "2026-12-29T16:08:55.139Z",
+      "date_modified": "2026-12-30T15:49:16.961Z",
       "authors": [],
       "tags": [
         "PH"
@@ -28,7 +42,7 @@
       "content_html": "<h2><a class=\"header-anchor\" href=\"#top1-google-flow-agent\"><span></span></a><a href=\"https://www.producthunt.com/products/google-flow\" target=\"_blank\" rel=\"noopener noreferrer\">TOP1    Google Flow Agent</a></h2>\n<p><img src=\"https://ph-files.imgix.net/launch-image-uploads/7d1fd6b7-06bb-41fa-8ddd-34c70f9e398a/db84c18a529032e33732aa36f332fc74139d6c7d1f7db2bce0b88d5ef77fd34c.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024\" alt=\"Google Flow Agent\" loading=\"lazy\"><br><br>\n<strong>【标语】</strong>：Make a 60-second video with voice and music in one chat<br>\n<strong>【介绍】</strong>：The new agent in Google Flow plans, generates, scores and edits multi-shot videos up to 60 seconds in one chat. It builds the shot list, writes and voices the narration, adds a soundtrack made with Lyria, and animates logos and text. Ask it to swap a shot or fix a title without redoing the whole video, then export in 16:9, 9:16 or 1:1. In early access for Google AI Ultra subscribers on desktop web, with a wider rollout planned for early 2027.<br>\n<strong>【官网】</strong>：<a href=\"https://www.producthunt.com/r/SZLKGLG27G25TI\" target=\"_blank\" rel=\"noopener noreferrer\">立即访问</a><br>\n<strong>【Product Hunt】</strong>：<a href=\"https://www.producthunt.com/products/google-flow\" target=\"_blank\" rel=\"noopener noreferrer\">View on Product Hunt</a><br><br></p>\n<p><strong>关键词</strong>：shot,60,video,Google,16,early<br>\n<strong>票数</strong>： 🔺238<br>\n<strong>是否精选</strong>：是<br>\n<strong>发布时间</strong>：2026年12月26日 PM04:01 (北京时间)<br><br></p>\n",
       "image": "https://ph-files.imgix.net/launch-image-uploads/7d1fd6b7-06bb-41fa-8ddd-34c70f9e398a/db84c18a529032e33732aa36f332fc74139d6c7d1f7db2bce0b88d5ef77fd34c.png?auto=format&fit=crop&frame=1&h=512&w=1024",
       "date_published": "2026-12-26T00:00:00.000Z",
-      "date_modified": "2026-12-29T16:08:55.140Z",
+      "date_modified": "2026-12-30T15:49:16.961Z",
       "authors": [],
       "tags": [
         "PH"
@@ -42,7 +56,7 @@
       "content_html": "<h2><a class=\"header-anchor\" href=\"#top1-pushary-for-partners\"><span></span></a><a href=\"https://www.producthunt.com/products/pushary\" target=\"_blank\" rel=\"noopener noreferrer\">TOP1    Pushary for Partners</a></h2>\n<p><img src=\"https://ph-files.imgix.net/mcp-draft-media/39db724c-ae63-463a-8bd4-ef9aa0d0b629.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024\" alt=\"Pushary for Partners\" loading=\"lazy\"><br><br>\n<strong>【标语】</strong>：Bring users back when your AI agent needs their OK<br>\n<strong>【介绍】</strong>：Your user asks your AI agent to write 38 emails, then closes the tab. The emails are ready, but the agent needs their OK and nobody is there. Pushary puts the question on their lock screen, with your product's name on it. If they miss it, Pushary can phone them. They say yes and the emails go out. Deny or no answer means nothing runs. Add a link, and they can open your product right from the question. You add two functions. Your users install our free app once, so you don't build one.<br>\n<strong>【官网】</strong>：<a href=\"https://www.producthunt.com/r/VIFKRAWX54CR6M\" target=\"_blank\" rel=\"noopener noreferrer\">立即访问</a><br>\n<strong>【Product Hunt】</strong>：<a href=\"https://www.producthunt.com/products/pushary\" target=\"_blank\" rel=\"noopener noreferrer\">View on Product Hunt</a><br><br></p>\n<p><strong>关键词</strong>：your,agent,their,emails,users,AI<br>\n<strong>票数</strong>： 🔺235<br>\n<strong>是否精选</strong>：是<br>\n<strong>发布时间</strong>：2026年12月25日 PM04:01 (北京时间)<br><br></p>\n",
       "image": "https://ph-files.imgix.net/mcp-draft-media/39db724c-ae63-463a-8bd4-ef9aa0d0b629.jpeg?auto=format&fit=crop&frame=1&h=512&w=1024",
       "date_published": "2026-12-25T00:00:00.000Z",
-      "date_modified": "2026-12-29T16:08:55.140Z",
+      "date_modified": "2026-12-30T15:49:16.962Z",
       "authors": [],
       "tags": [
         "PH"
@@ -56,7 +70,7 @@
       "content_html": "<h2><a class=\"header-anchor\" href=\"#top1-21st\"><span></span></a><a href=\"https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers\" target=\"_blank\" rel=\"noopener noreferrer\">TOP1    21st</a></h2>\n<p><img src=\"https://ph-files.imgix.net/9ecbe554-b51c-4b30-b723-122545e08d07.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024\" alt=\"21st\" loading=\"lazy\"><br><br>\n<strong>【标语】</strong>：Teach your coding agent your design taste<br>\n<strong>【介绍】</strong>：Save the apps, pages and components you like and say why. 21st keeps them as your project's Taste, and your coding agent reads it before it designs. Find references in real products, compare directions on a canvas, pin a comment and get the next version. Works with Claude Code, Codex and Cursor. Free to start.<br>\n<strong>【官网】</strong>：<a href=\"https://www.producthunt.com/r/PIV2M27CX4LS5Y\" target=\"_blank\" rel=\"noopener noreferrer\">立即访问</a><br>\n<strong>【Product Hunt】</strong>：<a href=\"https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers\" target=\"_blank\" rel=\"noopener noreferrer\">View on Product Hunt</a><br><br></p>\n<p><strong>关键词</strong>：your,coding,agent,Teach,design,tasteSave<br>\n<strong>票数</strong>： 🔺258<br>\n<strong>是否精选</strong>：是<br>\n<strong>发布时间</strong>：2026年12月24日 PM04:01 (北京时间)<br><br></p>\n",
       "image": "https://ph-files.imgix.net/9ecbe554-b51c-4b30-b723-122545e08d07.png?auto=format&fit=crop&frame=1&h=512&w=1024",
       "date_published": "2026-12-24T00:00:00.000Z",
-      "date_modified": "2026-12-29T16:08:55.141Z",
+      "date_modified": "2026-12-30T15:49:16.963Z",
       "authors": [],
       "tags": [
         "PH"
@@ -70,7 +84,7 @@
       "content_html": "<h2><a class=\"header-anchor\" href=\"#top1-playyy\"><span></span></a><a href=\"https://www.producthunt.com/products/playyy\" target=\"_blank\" rel=\"noopener noreferrer\">TOP1    Playyy</a></h2>\n<p><img src=\"https://ph-files.imgix.net/mcp-draft-media/91e5600e-6120-487b-ab8b-857bfbfc1c77.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024\" alt=\"Playyy\" loading=\"lazy\"><br><br>\n<strong>【标语】</strong>：Create editable designs, decks &amp; sites on one AI canvas<br>\n<strong>【介绍】</strong>：Playyy is the go-to creative AI for every marketer: great design, no designer needed. Ask once and get posts, product images, slides, docs and sites that look designed and match as one set. Every design opens as real layers: change any word, photo or shape, or circle one part and say what to change, and the rest stays put. Paste your website and Playyy puts your logo, colors and fonts on every design. Drop in a PDF, Word, PowerPoint or Excel file and get a design you can edit and export.<br>\n<strong>【官网】</strong>：<a href=\"https://www.producthunt.com/r/RTGFKV2NXHDR4T\" target=\"_blank\" rel=\"noopener noreferrer\">立即访问</a><br>\n<strong>【Product Hunt】</strong>：<a href=\"https://www.producthunt.com/products/playyy\" target=\"_blank\" rel=\"noopener noreferrer\">View on Product Hunt</a><br><br></p>\n<p><strong>关键词</strong>：design,sites,AI,every,get,change<br>\n<strong>票数</strong>： 🔺284<br>\n<strong>是否精选</strong>：是<br>\n<strong>发布时间</strong>：2026年12月23日 PM04:01 (北京时间)<br><br></p>\n",
       "image": "https://ph-files.imgix.net/mcp-draft-media/91e5600e-6120-487b-ab8b-857bfbfc1c77.jpeg?auto=format&fit=crop&frame=1&h=512&w=1024",
       "date_published": "2026-12-23T00:00:00.000Z",
-      "date_modified": "2026-12-29T16:08:55.142Z",
+      "date_modified": "2026-12-30T15:49:16.963Z",
       "authors": [],
       "tags": [
         "PH"
@@ -84,7 +98,7 @@
       "content_html": "<h2><a class=\"header-anchor\" href=\"#top1-shop-honestly\"><span></span></a><a href=\"https://www.producthunt.com/products/honestly\" target=\"_blank\" rel=\"noopener noreferrer\">TOP1    Shop Honestly</a></h2>\n<p><img src=\"https://ph-files.imgix.net/0ba35110-d01e-44e8-989b-94dc65fa49f1.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024\" alt=\"Shop Honestly\" loading=\"lazy\"><br><br>\n<strong>【标语】</strong>：Honest reviews from social media, right where you shop<br>\n<strong>【介绍】</strong>：Trust is missing from online shopping. Shop Honestly is a free Chrome extension that brings real product opinions from Reddit, TikTok, YouTube &amp; Instagram to product pages. Ads, sponsored content, and AI-generated posts are labeled so you can find honest opinions in one click.<br>\n<strong>【官网】</strong>：<a href=\"https://www.producthunt.com/r/D2SAZPHU7GOBYJ\" target=\"_blank\" rel=\"noopener noreferrer\">立即访问</a><br>\n<strong>【Product Hunt】</strong>：<a href=\"https://www.producthunt.com/products/honestly\" target=\"_blank\" rel=\"noopener noreferrer\">View on Product Hunt</a><br><br></p>\n<p><strong>关键词</strong>：product,opinions,Honest,reviews,social,media<br>\n<strong>票数</strong>： 🔺314<br>\n<strong>是否精选</strong>：是<br>\n<strong>发布时间</strong>：2026年12月22日 PM04:00 (北京时间)<br><br></p>\n",
       "image": "https://ph-files.imgix.net/0ba35110-d01e-44e8-989b-94dc65fa49f1.jpeg?auto=format&fit=crop&frame=1&h=512&w=1024",
       "date_published": "2026-12-22T00:00:00.000Z",
-      "date_modified": "2026-12-29T16:08:55.143Z",
+      "date_modified": "2026-12-30T15:49:16.964Z",
       "authors": [],
       "tags": [
         "PH"
@@ -98,7 +112,7 @@
       "content_html": "<h2><a class=\"header-anchor\" href=\"#top1-take-take-take\"><span></span></a><a href=\"https://www.producthunt.com/products/take-take-take\" target=\"_blank\" rel=\"noopener noreferrer\">TOP1    Take Take Take</a></h2>\n<p><img src=\"https://ph-files.imgix.net/939834b3-344c-4d8e-8c16-006f82d338d3.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024\" alt=\"Take Take Take\" loading=\"lazy\"><br><br>\n<strong>【标语】</strong>：Play chess, improve your game, and share your journey<br>\n<strong>【介绍】</strong>：Take Take Take is a platform for playing, learning and sharing chess. Play for free on web, iOS and Android, get game reviews, coach sessions and puzzles, and join a community of chess fans. Co-founded by Magnus Carlsen.<br>\n<strong>【官网】</strong>：<a href=\"https://www.producthunt.com/r/IJ44P6CTJC6QTX\" target=\"_blank\" rel=\"noopener noreferrer\">立即访问</a><br>\n<strong>【Product Hunt】</strong>：<a href=\"https://www.producthunt.com/products/take-take-take\" target=\"_blank\" rel=\"noopener noreferrer\">View on Product Hunt</a><br><br></p>\n<p><strong>关键词</strong>：chess,Play,your,game,Take,improve<br>\n<strong>票数</strong>： 🔺248<br>\n<strong>是否精选</strong>：是<br>\n<strong>发布时间</strong>：2026年12月21日 PM04:01 (北京时间)<br><br></p>\n",
       "image": "https://ph-files.imgix.net/939834b3-344c-4d8e-8c16-006f82d338d3.png?auto=format&fit=crop&frame=1&h=512&w=1024",
       "date_published": "2026-12-21T00:00:00.000Z",
-      "date_modified": "2026-12-29T16:08:55.143Z",
+      "date_modified": "2026-12-30T15:49:16.964Z",
       "authors": [],
       "tags": [
         "PH"
@@ -112,7 +126,7 @@
       "content_html": "<h2><a class=\"header-anchor\" href=\"#top1-zizkadb\"><span></span></a><a href=\"https://www.producthunt.com/products/zizka-ai\" target=\"_blank\" rel=\"noopener noreferrer\">TOP1    ZizkaDB</a></h2>\n<p><img src=\"https://ph-files.imgix.net/2a94bf28-bedf-43cf-8cbe-36845f26c8c3.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024\" alt=\"ZizkaDB\" loading=\"lazy\"><br><br>\n<strong>【标语】</strong>：Open-source compliance database for AI agents<br>\n<strong>【介绍】</strong>：ZizkaDB keeps tamper-evident records of every AI agent decision. Each event is cryptographically hash-chained, so auditors can verify nothing changed. Replay sessions, show the evidence behind each step, and support EU AI Act, DORA, and GDPR record-keeping, including erasure. Python and TypeScript SDKs. Open source and self-hosted, or managed cloud hosted in the EU. Built for banking, healthcare, and defense.<br>\n<strong>【官网】</strong>：<a href=\"https://www.producthunt.com/r/UN5GEBSJDW2TUE\" target=\"_blank\" rel=\"noopener noreferrer\">立即访问</a><br>\n<strong>【Product Hunt】</strong>：<a href=\"https://www.producthunt.com/products/zizka-ai\" target=\"_blank\" rel=\"noopener noreferrer\">View on Product Hunt</a><br><br></p>\n<p><strong>关键词</strong>：AI,Open,source,EU,hosted,compliance<br>\n<strong>票数</strong>： 🔺255<br>\n<strong>是否精选</strong>：是<br>\n<strong>发布时间</strong>：2026年12月20日 PM04:01 (北京时间)<br><br></p>\n",
       "image": "https://ph-files.imgix.net/2a94bf28-bedf-43cf-8cbe-36845f26c8c3.png?auto=format&fit=crop&frame=1&h=512&w=1024",
       "date_published": "2026-12-20T00:00:00.000Z",
-      "date_modified": "2026-12-29T16:08:55.144Z",
+      "date_modified": "2026-12-30T15:49:16.965Z",
       "authors": [],
       "tags": [
         "PH"
@@ -126,21 +140,7 @@
       "content_html": "<h2><a class=\"header-anchor\" href=\"#top1-polystatus-dev\"><span></span></a><a href=\"https://www.producthunt.com/products/polylane\" target=\"_blank\" rel=\"noopener noreferrer\">TOP1    polystatus.dev</a></h2>\n<p><img src=\"https://ph-files.imgix.net/launch-image-uploads/b9036c27-6c20-4e3c-964f-2989517855fd/6dd250d56e592533c962b69c2a981188eca4caf0b75bef6fb0d97abb763d3c0b.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024\" alt=\"polystatus.dev\" loading=\"lazy\"><br><br>\n<strong>【标语】</strong>：A free status page for your site in seconds<br>\n<strong>【介绍】</strong>：Enter your domain to get a free status page. We’ll find your services, match your brand, and check uptime. Claim your page to use your own domain.<br>\n<strong>【官网】</strong>：<a href=\"https://www.producthunt.com/r/VNQ5F6XRC6JZBW\" target=\"_blank\" rel=\"noopener noreferrer\">立即访问</a><br>\n<strong>【Product Hunt】</strong>：<a href=\"https://www.producthunt.com/products/polylane\" target=\"_blank\" rel=\"noopener noreferrer\">View on Product Hunt</a><br><br></p>\n<p><strong>关键词</strong>：your,page,free,status,domain,site<br>\n<strong>票数</strong>： 🔺214<br>\n<strong>是否精选</strong>：是<br>\n<strong>发布时间</strong>：2026年12月19日 PM04:01 (北京时间)<br><br></p>\n",
       "image": "https://ph-files.imgix.net/launch-image-uploads/b9036c27-6c20-4e3c-964f-2989517855fd/6dd250d56e592533c962b69c2a981188eca4caf0b75bef6fb0d97abb763d3c0b.jpeg?auto=format&fit=crop&frame=1&h=512&w=1024",
       "date_published": "2026-12-19T00:00:00.000Z",
-      "date_modified": "2026-12-29T16:08:55.145Z",
-      "authors": [],
-      "tags": [
-        "PH"
-      ]
-    },
-    {
-      "title": "PH今日热榜 | 2026-12-18",
-      "url": "https://github.camscanner.top/daily/posts/PH-daily-2026-12-18.html",
-      "id": "https://github.camscanner.top/daily/posts/PH-daily-2026-12-18.html",
-      "summary": "TOP1 Agentcall Agentcall 【标语】：Your AI agents join meetings and speak 90+ languages 【介绍】：agentcall lets any AI agent join Google Meet, Zoom and Teams as a real participant. It li...",
-      "content_html": "<h2><a class=\"header-anchor\" href=\"#top1-agentcall\"><span></span></a><a href=\"https://www.producthunt.com/products/agentcall-3\" target=\"_blank\" rel=\"noopener noreferrer\">TOP1    Agentcall</a></h2>\n<p><img src=\"https://ph-files.imgix.net/17a22c67-c949-4a78-b565-2306a6ef576b.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024\" alt=\"Agentcall\" loading=\"lazy\"><br><br>\n<strong>【标语】</strong>：Your AI agents join meetings and speak 90+ languages<br>\n<strong>【介绍】</strong>：agentcall lets any AI agent join Google Meet, Zoom and Teams as a real participant. It listens and responds in real time in 90+ languages, shares its screen, presents and chats, all with the context your agent already has. Install it as a skill in Claude Code, Codex, Cursor or Gemini CLI, or build it into your product for sales calls, product demos, customer support and interviews.<br>\n<strong>【官网】</strong>：<a href=\"https://www.producthunt.com/r/W36JT3JUS2R5LE\" target=\"_blank\" rel=\"noopener noreferrer\">立即访问</a><br>\n<strong>【Product Hunt】</strong>：<a href=\"https://www.producthunt.com/products/agentcall-3\" target=\"_blank\" rel=\"noopener noreferrer\">View on Product Hunt</a><br><br></p>\n<p><strong>关键词</strong>：AI,join,90,agent,real,your<br>\n<strong>票数</strong>： 🔺395<br>\n<strong>是否精选</strong>：是<br>\n<strong>发布时间</strong>：2026年12月18日 PM04:01 (北京时间)<br><br></p>\n",
-      "image": "https://ph-files.imgix.net/17a22c67-c949-4a78-b565-2306a6ef576b.jpeg?auto=format&fit=crop&frame=1&h=512&w=1024",
-      "date_published": "2026-12-18T00:00:00.000Z",
-      "date_modified": "2026-12-29T16:08:55.146Z",
+      "date_modified": "2026-12-30T15:49:16.966Z",
       "authors": [],
       "tags": [
         "PH"

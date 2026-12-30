@@ -6,11 +6,32 @@
     <link>https://github.camscanner.top/daily/</link>
     <description>每日追踪 Product Hunt 与 GitHub 热门项目，整理产品趋势、开源工具和效率应用。</description>
     <language>zh-CN</language>
-    <pubDate>Tue, 29 Dec 2026 16:08:55 GMT</pubDate>
-    <lastBuildDate>Tue, 29 Dec 2026 16:08:55 GMT</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 15:49:16 GMT</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:49:16 GMT</lastBuildDate>
     <generator>@vuepress/plugin-feed</generator>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
     <category>PH</category>
+    <item>
+      <title>PH今日热榜 | 2026-12-28</title>
+      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-28.html</link>
+      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-12-28.html</guid>
+      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-12-28</source>
+      <description>TOP1 AI Engineering from Scratch AI Engineering from Scratch 【标语】：From neural nets to production AI in 542 free lessons 【介绍】：Build a neural network in Python before you touch Py...</description>
+      <category>PH</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-ai-engineering-from-scratch"><span></span></a><a href="https://www.producthunt.com/products/ai-engineering-from-scratch" target="_blank" rel="noopener noreferrer">TOP1    AI Engineering from Scratch</a></h2>
+<p><img src="https://ph-files.imgix.net/launch-image-uploads/e38be2af-fc41-41d9-b5b0-7627603d6073/50758742957c3ead14faea1597b52d6bc7caf7e1dd4ad1ec2c5feb35f3c8fe2d.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="AI Engineering from Scratch" loading="lazy"><br><br>
+<strong>【标语】</strong>：From neural nets to production AI in 542 free lessons<br>
+<strong>【介绍】</strong>：Build a neural network in Python before you touch PyTorch. Then write a tokenizer, train a small GPT and build a coding agent that edits files and runs tests. The curriculum is free and open source, with 79 projects and six books. Run 452 lessons in your browser without signing up.<br>
+<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/5GQDS7FAUM3QKJ" target="_blank" rel="noopener noreferrer">立即访问</a><br>
+<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/ai-engineering-from-scratch" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
+<p><strong>关键词</strong>：neural,free,nets,production,AI,542<br>
+<strong>票数</strong>： 🔺250<br>
+<strong>是否精选</strong>：是<br>
+<strong>发布时间</strong>：2026年12月28日 PM04:01 (北京时间)<br><br></p>
+]]></content:encoded>
+      <enclosure url="https://ph-files.imgix.net/launch-image-uploads/e38be2af-fc41-41d9-b5b0-7627603d6073/50758742957c3ead14faea1597b52d6bc7caf7e1dd4ad1ec2c5feb35f3c8fe2d.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
+    </item>
     <item>
       <title>PH今日热榜 | 2026-12-27</title>
       <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-27.html</link>
@@ -199,27 +220,6 @@
 <strong>发布时间</strong>：2026年12月19日 PM04:01 (北京时间)<br><br></p>
 ]]></content:encoded>
       <enclosure url="https://ph-files.imgix.net/launch-image-uploads/b9036c27-6c20-4e3c-964f-2989517855fd/6dd250d56e592533c962b69c2a981188eca4caf0b75bef6fb0d97abb763d3c0b.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
-    </item>
-    <item>
-      <title>PH今日热榜 | 2026-12-18</title>
-      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-18.html</link>
-      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-12-18.html</guid>
-      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-12-18</source>
-      <description>TOP1 Agentcall Agentcall 【标语】：Your AI agents join meetings and speak 90+ languages 【介绍】：agentcall lets any AI agent join Google Meet, Zoom and Teams as a real participant. It li...</description>
-      <category>PH</category>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-agentcall"><span></span></a><a href="https://www.producthunt.com/products/agentcall-3" target="_blank" rel="noopener noreferrer">TOP1    Agentcall</a></h2>
-<p><img src="https://ph-files.imgix.net/17a22c67-c949-4a78-b565-2306a6ef576b.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Agentcall" loading="lazy"><br><br>
-<strong>【标语】</strong>：Your AI agents join meetings and speak 90+ languages<br>
-<strong>【介绍】</strong>：agentcall lets any AI agent join Google Meet, Zoom and Teams as a real participant. It listens and responds in real time in 90+ languages, shares its screen, presents and chats, all with the context your agent already has. Install it as a skill in Claude Code, Codex, Cursor or Gemini CLI, or build it into your product for sales calls, product demos, customer support and interviews.<br>
-<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/W36JT3JUS2R5LE" target="_blank" rel="noopener noreferrer">立即访问</a><br>
-<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/agentcall-3" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
-<p><strong>关键词</strong>：AI,join,90,agent,real,your<br>
-<strong>票数</strong>： 🔺395<br>
-<strong>是否精选</strong>：是<br>
-<strong>发布时间</strong>：2026年12月18日 PM04:01 (北京时间)<br><br></p>
-]]></content:encoded>
-      <enclosure url="https://ph-files.imgix.net/17a22c67-c949-4a78-b565-2306a6ef576b.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
     </item>
   </channel>
 </rss>
