@@ -4,16 +4,41 @@
   <title>DAYHACK</title>
   <subtitle>每日追踪 Product Hunt 与 GitHub 热门项目，整理产品趋势、开源工具和效率应用。</subtitle>
   <icon>https://github.camscanner.top/daily/favicon.ico</icon>
-  <updated>2026-12-30T15:49:16.870Z</updated>
+  <updated>2026-12-31T15:56:11.737Z</updated>
   <generator>@vuepress/plugin-feed</generator>
   <link rel="self" href="https://github.camscanner.top/daily/atom.xml"/>
   <link rel="alternate" href="https://github.camscanner.top/daily/"/>
   <category term="PH"/>
   <entry>
+    <title type="text">PH今日热榜 | 2026-12-29</title>
+    <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-29.html</id>
+    <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-29.html"/>
+    <updated>2026-12-31T15:56:11.738Z</updated>
+    <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-claude-saved-logins"><span></span></a><a href="https://www.producthunt.com/products/claude" target="_blank" rel="noopener noreferrer">TOP1    Claude Saved Logins</a></h2>
+<p><img src="https://ph-files.imgix.net/648209eb-bc9c-4d2d-9d1b-eb5641bc4ae0.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Claude Saved Logins" loading="lazy"><br><br>
+<strong>【标语】</strong>：Let Claude sign in to websites and keep working for you<br>
+<strong>【介绍】</strong>：Claude can use saved website logins to sign in and continue browser tasks, including scheduled ones. Approve sign-ins with a passkey or allow automatic access for selected sites. Rolling out in beta for US Pro, Max and Ultra users on web, Mac and iOS.<br>
+<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/IEGVHC2KGFNX4R" target="_blank" rel="noopener noreferrer">立即访问</a><br>
+<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/claude" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>]]></summary>
+    <content type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-claude-saved-logins"><span></span></a><a href="https://www.producthunt.com/products/claude" target="_blank" rel="noopener noreferrer">TOP1    Claude Saved Logins</a></h2>
+<p><img src="https://ph-files.imgix.net/648209eb-bc9c-4d2d-9d1b-eb5641bc4ae0.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Claude Saved Logins" loading="lazy"><br><br>
+<strong>【标语】</strong>：Let Claude sign in to websites and keep working for you<br>
+<strong>【介绍】</strong>：Claude can use saved website logins to sign in and continue browser tasks, including scheduled ones. Approve sign-ins with a passkey or allow automatic access for selected sites. Rolling out in beta for US Pro, Max and Ultra users on web, Mac and iOS.<br>
+<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/IEGVHC2KGFNX4R" target="_blank" rel="noopener noreferrer">立即访问</a><br>
+<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/claude" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
+<p><strong>关键词</strong>：sign,Let,Claude,websites,keep,working<br>
+<strong>票数</strong>： 🔺286<br>
+<strong>是否精选</strong>：是<br>
+<strong>发布时间</strong>：2026年12月29日 PM04:01 (北京时间)<br><br></p>
+]]></content>
+    <category term="PH"/>
+    <published>2026-12-29T00:00:00.000Z</published>
+  </entry>
+  <entry>
     <title type="text">PH今日热榜 | 2026-12-28</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-28.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-28.html"/>
-    <updated>2026-12-30T15:49:16.871Z</updated>
+    <updated>2026-12-31T15:56:11.751Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-ai-engineering-from-scratch"><span></span></a><a href="https://www.producthunt.com/products/ai-engineering-from-scratch" target="_blank" rel="noopener noreferrer">TOP1    AI Engineering from Scratch</a></h2>
 <p><img src="https://ph-files.imgix.net/launch-image-uploads/e38be2af-fc41-41d9-b5b0-7627603d6073/50758742957c3ead14faea1597b52d6bc7caf7e1dd4ad1ec2c5feb35f3c8fe2d.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="AI Engineering from Scratch" loading="lazy"><br><br>
 <strong>【标语】</strong>：From neural nets to production AI in 542 free lessons<br>
@@ -38,7 +63,7 @@
     <title type="text">PH今日热榜 | 2026-12-27</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-27.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-27.html"/>
-    <updated>2026-12-30T15:49:16.883Z</updated>
+    <updated>2026-12-31T15:56:11.763Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-product-hunt-wrapped-2026"><span></span></a><a href="https://www.producthunt.com/products/product-hunt-wrapped-2025" target="_blank" rel="noopener noreferrer">TOP1    Product Hunt Wrapped 2026</a></h2>
 <p><img src="https://ph-files.imgix.net/mcp-draft-media/62f8f481-d356-4d67-9af5-27635a7bee9e.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Product Hunt Wrapped 2026" loading="lazy"><br><br>
 <strong>【标语】</strong>：Your year as a maker on Product Hunt, as a story<br>
@@ -63,7 +88,7 @@
     <title type="text">PH今日热榜 | 2026-12-26</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-26.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-26.html"/>
-    <updated>2026-12-30T15:49:16.893Z</updated>
+    <updated>2026-12-31T15:56:11.776Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-google-flow-agent"><span></span></a><a href="https://www.producthunt.com/products/google-flow" target="_blank" rel="noopener noreferrer">TOP1    Google Flow Agent</a></h2>
 <p><img src="https://ph-files.imgix.net/launch-image-uploads/7d1fd6b7-06bb-41fa-8ddd-34c70f9e398a/db84c18a529032e33732aa36f332fc74139d6c7d1f7db2bce0b88d5ef77fd34c.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Google Flow Agent" loading="lazy"><br><br>
 <strong>【标语】</strong>：Make a 60-second video with voice and music in one chat<br>
@@ -88,7 +113,7 @@
     <title type="text">PH今日热榜 | 2026-12-25</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-25.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-25.html"/>
-    <updated>2026-12-30T15:49:16.899Z</updated>
+    <updated>2026-12-31T15:56:11.784Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-pushary-for-partners"><span></span></a><a href="https://www.producthunt.com/products/pushary" target="_blank" rel="noopener noreferrer">TOP1    Pushary for Partners</a></h2>
 <p><img src="https://ph-files.imgix.net/mcp-draft-media/39db724c-ae63-463a-8bd4-ef9aa0d0b629.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Pushary for Partners" loading="lazy"><br><br>
 <strong>【标语】</strong>：Bring users back when your AI agent needs their OK<br>
@@ -113,7 +138,7 @@
     <title type="text">PH今日热榜 | 2026-12-24</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-24.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-24.html"/>
-    <updated>2026-12-30T15:49:16.908Z</updated>
+    <updated>2026-12-31T15:56:11.794Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-21st"><span></span></a><a href="https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers" target="_blank" rel="noopener noreferrer">TOP1    21st</a></h2>
 <p><img src="https://ph-files.imgix.net/9ecbe554-b51c-4b30-b723-122545e08d07.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="21st" loading="lazy"><br><br>
 <strong>【标语】</strong>：Teach your coding agent your design taste<br>
@@ -138,7 +163,7 @@
     <title type="text">PH今日热榜 | 2026-12-23</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-23.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-23.html"/>
-    <updated>2026-12-30T15:49:16.916Z</updated>
+    <updated>2026-12-31T15:56:11.802Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-playyy"><span></span></a><a href="https://www.producthunt.com/products/playyy" target="_blank" rel="noopener noreferrer">TOP1    Playyy</a></h2>
 <p><img src="https://ph-files.imgix.net/mcp-draft-media/91e5600e-6120-487b-ab8b-857bfbfc1c77.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Playyy" loading="lazy"><br><br>
 <strong>【标语】</strong>：Create editable designs, decks &amp; sites on one AI canvas<br>
@@ -163,7 +188,7 @@
     <title type="text">PH今日热榜 | 2026-12-22</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-22.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-22.html"/>
-    <updated>2026-12-30T15:49:16.923Z</updated>
+    <updated>2026-12-31T15:56:11.812Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-shop-honestly"><span></span></a><a href="https://www.producthunt.com/products/honestly" target="_blank" rel="noopener noreferrer">TOP1    Shop Honestly</a></h2>
 <p><img src="https://ph-files.imgix.net/0ba35110-d01e-44e8-989b-94dc65fa49f1.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Shop Honestly" loading="lazy"><br><br>
 <strong>【标语】</strong>：Honest reviews from social media, right where you shop<br>
@@ -188,7 +213,7 @@
     <title type="text">PH今日热榜 | 2026-12-21</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-21.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-21.html"/>
-    <updated>2026-12-30T15:49:16.932Z</updated>
+    <updated>2026-12-31T15:56:11.824Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-take-take-take"><span></span></a><a href="https://www.producthunt.com/products/take-take-take" target="_blank" rel="noopener noreferrer">TOP1    Take Take Take</a></h2>
 <p><img src="https://ph-files.imgix.net/939834b3-344c-4d8e-8c16-006f82d338d3.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Take Take Take" loading="lazy"><br><br>
 <strong>【标语】</strong>：Play chess, improve your game, and share your journey<br>
@@ -213,7 +238,7 @@
     <title type="text">PH今日热榜 | 2026-12-20</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-20.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-20.html"/>
-    <updated>2026-12-30T15:49:16.940Z</updated>
+    <updated>2026-12-31T15:56:11.830Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-zizkadb"><span></span></a><a href="https://www.producthunt.com/products/zizka-ai" target="_blank" rel="noopener noreferrer">TOP1    ZizkaDB</a></h2>
 <p><img src="https://ph-files.imgix.net/2a94bf28-bedf-43cf-8cbe-36845f26c8c3.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="ZizkaDB" loading="lazy"><br><br>
 <strong>【标语】</strong>：Open-source compliance database for AI agents<br>
@@ -233,30 +258,5 @@
 ]]></content>
     <category term="PH"/>
     <published>2026-12-20T00:00:00.000Z</published>
-  </entry>
-  <entry>
-    <title type="text">PH今日热榜 | 2026-12-19</title>
-    <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-19.html</id>
-    <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-19.html"/>
-    <updated>2026-12-30T15:49:16.948Z</updated>
-    <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-polystatus-dev"><span></span></a><a href="https://www.producthunt.com/products/polylane" target="_blank" rel="noopener noreferrer">TOP1    polystatus.dev</a></h2>
-<p><img src="https://ph-files.imgix.net/launch-image-uploads/b9036c27-6c20-4e3c-964f-2989517855fd/6dd250d56e592533c962b69c2a981188eca4caf0b75bef6fb0d97abb763d3c0b.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="polystatus.dev" loading="lazy"><br><br>
-<strong>【标语】</strong>：A free status page for your site in seconds<br>
-<strong>【介绍】</strong>：Enter your domain to get a free status page. We’ll find your services, match your brand, and check uptime. Claim your page to use your own domain.<br>
-<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/VNQ5F6XRC6JZBW" target="_blank" rel="noopener noreferrer">立即访问</a><br>
-<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/polylane" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>]]></summary>
-    <content type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-polystatus-dev"><span></span></a><a href="https://www.producthunt.com/products/polylane" target="_blank" rel="noopener noreferrer">TOP1    polystatus.dev</a></h2>
-<p><img src="https://ph-files.imgix.net/launch-image-uploads/b9036c27-6c20-4e3c-964f-2989517855fd/6dd250d56e592533c962b69c2a981188eca4caf0b75bef6fb0d97abb763d3c0b.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="polystatus.dev" loading="lazy"><br><br>
-<strong>【标语】</strong>：A free status page for your site in seconds<br>
-<strong>【介绍】</strong>：Enter your domain to get a free status page. We’ll find your services, match your brand, and check uptime. Claim your page to use your own domain.<br>
-<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/VNQ5F6XRC6JZBW" target="_blank" rel="noopener noreferrer">立即访问</a><br>
-<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/polylane" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
-<p><strong>关键词</strong>：your,page,free,status,domain,site<br>
-<strong>票数</strong>： 🔺214<br>
-<strong>是否精选</strong>：是<br>
-<strong>发布时间</strong>：2026年12月19日 PM04:01 (北京时间)<br><br></p>
-]]></content>
-    <category term="PH"/>
-    <published>2026-12-19T00:00:00.000Z</published>
   </entry>
 </feed>
