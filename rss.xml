@@ -6,11 +6,32 @@
     <link>https://github.camscanner.top/daily/</link>
     <description>每日追踪 Product Hunt 与 GitHub 热门项目，整理产品趋势、开源工具和效率应用。</description>
     <language>zh-CN</language>
-    <pubDate>Thu, 31 Dec 2026 15:56:11 GMT</pubDate>
-    <lastBuildDate>Thu, 31 Dec 2026 15:56:11 GMT</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 16:17:35 GMT</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:17:35 GMT</lastBuildDate>
     <generator>@vuepress/plugin-feed</generator>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
     <category>PH</category>
+    <item>
+      <title>PH今日热榜 | 2026-12-30</title>
+      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-30.html</link>
+      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-12-30.html</guid>
+      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-12-30</source>
+      <description>TOP1 Dingbat Dingbat 【标语】：A free Mac widget that tells you which app just dinged 【介绍】：Heard a ding and can&amp;apos;t tell where it came from? Dingbat is a free Mac widget that names the...</description>
+      <category>PH</category>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-dingbat"><span></span></a><a href="https://www.producthunt.com/products/dingbat" target="_blank" rel="noopener noreferrer">TOP1    Dingbat</a></h2>
+<p><img src="https://ph-files.imgix.net/launch-image-uploads/1029250e-c058-411f-aa06-21b49fe1fd7c/01bc8d921d76e80024d43c6e11b674b7e03fc81097a9ca7ba6fba5eb493a18e3.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Dingbat" loading="lazy"><br><br>
+<strong>【标语】</strong>：A free Mac widget that tells you which app just dinged<br>
+<strong>【介绍】</strong>：Heard a ding and can't tell where it came from? Dingbat is a free Mac widget that names the app or website and takes you back to it. It also sorts your last day of notifications into what needs you now and what can wait. Your history stays on your Mac.<br>
+<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/7KMBK3M6WGC5HY" target="_blank" rel="noopener noreferrer">立即访问</a><br>
+<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/dingbat" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
+<p><strong>关键词</strong>：Mac,free,widget,app,your,what<br>
+<strong>票数</strong>： 🔺232<br>
+<strong>是否精选</strong>：是<br>
+<strong>发布时间</strong>：2026年12月30日 PM04:01 (北京时间)<br><br></p>
+]]></content:encoded>
+      <enclosure url="https://ph-files.imgix.net/launch-image-uploads/1029250e-c058-411f-aa06-21b49fe1fd7c/01bc8d921d76e80024d43c6e11b674b7e03fc81097a9ca7ba6fba5eb493a18e3.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
+    </item>
     <item>
       <title>PH今日热榜 | 2026-12-29</title>
       <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-29.html</link>
@@ -199,27 +220,6 @@
 <strong>发布时间</strong>：2026年12月21日 PM04:01 (北京时间)<br><br></p>
 ]]></content:encoded>
       <enclosure url="https://ph-files.imgix.net/939834b3-344c-4d8e-8c16-006f82d338d3.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
-    </item>
-    <item>
-      <title>PH今日热榜 | 2026-12-20</title>
-      <link>https://github.camscanner.top/daily/posts/PH-daily-2026-12-20.html</link>
-      <guid>https://github.camscanner.top/daily/posts/PH-daily-2026-12-20.html</guid>
-      <source url="https://github.camscanner.top/daily/rss.xml">PH今日热榜 | 2026-12-20</source>
-      <description>TOP1 ZizkaDB ZizkaDB 【标语】：Open-source compliance database for AI agents 【介绍】：ZizkaDB keeps tamper-evident records of every AI agent decision. Each event is cryptographically has...</description>
-      <category>PH</category>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <content:encoded><![CDATA[<h2><a class="header-anchor" href="#top1-zizkadb"><span></span></a><a href="https://www.producthunt.com/products/zizka-ai" target="_blank" rel="noopener noreferrer">TOP1    ZizkaDB</a></h2>
-<p><img src="https://ph-files.imgix.net/2a94bf28-bedf-43cf-8cbe-36845f26c8c3.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="ZizkaDB" loading="lazy"><br><br>
-<strong>【标语】</strong>：Open-source compliance database for AI agents<br>
-<strong>【介绍】</strong>：ZizkaDB keeps tamper-evident records of every AI agent decision. Each event is cryptographically hash-chained, so auditors can verify nothing changed. Replay sessions, show the evidence behind each step, and support EU AI Act, DORA, and GDPR record-keeping, including erasure. Python and TypeScript SDKs. Open source and self-hosted, or managed cloud hosted in the EU. Built for banking, healthcare, and defense.<br>
-<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/UN5GEBSJDW2TUE" target="_blank" rel="noopener noreferrer">立即访问</a><br>
-<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/zizka-ai" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
-<p><strong>关键词</strong>：AI,Open,source,EU,hosted,compliance<br>
-<strong>票数</strong>： 🔺255<br>
-<strong>是否精选</strong>：是<br>
-<strong>发布时间</strong>：2026年12月20日 PM04:01 (北京时间)<br><br></p>
-]]></content:encoded>
-      <enclosure url="https://ph-files.imgix.net/2a94bf28-bedf-43cf-8cbe-36845f26c8c3.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" type="image/"/>
     </item>
   </channel>
 </rss>
