@@ -4,16 +4,41 @@
   <title>DAYHACK</title>
   <subtitle>每日追踪 Product Hunt 与 GitHub 热门项目，整理产品趋势、开源工具和效率应用。</subtitle>
   <icon>https://github.camscanner.top/daily/favicon.ico</icon>
-  <updated>2027-01-01T16:17:35.296Z</updated>
+  <updated>2027-01-02T15:00:33.842Z</updated>
   <generator>@vuepress/plugin-feed</generator>
   <link rel="self" href="https://github.camscanner.top/daily/atom.xml"/>
   <link rel="alternate" href="https://github.camscanner.top/daily/"/>
   <category term="PH"/>
   <entry>
+    <title type="text">PH今日热榜 | 2026-12-31</title>
+    <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-31.html</id>
+    <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-31.html"/>
+    <updated>2027-01-02T15:00:33.843Z</updated>
+    <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-firecrawl-people-search"><span></span></a><a href="https://www.producthunt.com/products/extract-by-firecrawl" target="_blank" rel="noopener noreferrer">TOP1    Firecrawl People Search</a></h2>
+<p><img src="https://ph-files.imgix.net/79900c09-d3cf-491a-a663-904979788b89.webp?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Firecrawl People Search" loading="lazy"><br><br>
+<strong>【标语】</strong>：Search 250M+ people directly in ChatGPT and Claude<br>
+<strong>【介绍】</strong>：Firecrawl People Search lets you search 250M+ professional profiles directly inside ChatGPT and Claude. Find founders, buyers and candidates by role, company and location. Get current job titles, work history and skills in a single prompt, with automatic fallback across 65+ data providers through one Firecrawl connection.<br>
+<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/A3SJ6NNFWEPSSH" target="_blank" rel="noopener noreferrer">立即访问</a><br>
+<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/extract-by-firecrawl" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>]]></summary>
+    <content type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-firecrawl-people-search"><span></span></a><a href="https://www.producthunt.com/products/extract-by-firecrawl" target="_blank" rel="noopener noreferrer">TOP1    Firecrawl People Search</a></h2>
+<p><img src="https://ph-files.imgix.net/79900c09-d3cf-491a-a663-904979788b89.webp?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Firecrawl People Search" loading="lazy"><br><br>
+<strong>【标语】</strong>：Search 250M+ people directly in ChatGPT and Claude<br>
+<strong>【介绍】</strong>：Firecrawl People Search lets you search 250M+ professional profiles directly inside ChatGPT and Claude. Find founders, buyers and candidates by role, company and location. Get current job titles, work history and skills in a single prompt, with automatic fallback across 65+ data providers through one Firecrawl connection.<br>
+<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/A3SJ6NNFWEPSSH" target="_blank" rel="noopener noreferrer">立即访问</a><br>
+<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/extract-by-firecrawl" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
+<p><strong>关键词</strong>：Search,250M,directly,ChatGPT,people,ClaudeFirecrawl<br>
+<strong>票数</strong>： 🔺252<br>
+<strong>是否精选</strong>：是<br>
+<strong>发布时间</strong>：2026年12月31日 PM04:01 (北京时间)<br><br></p>
+]]></content>
+    <category term="PH"/>
+    <published>2026-12-31T00:00:00.000Z</published>
+  </entry>
+  <entry>
     <title type="text">PH今日热榜 | 2026-12-30</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-30.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-30.html"/>
-    <updated>2027-01-01T16:17:35.298Z</updated>
+    <updated>2027-01-02T15:00:33.855Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-dingbat"><span></span></a><a href="https://www.producthunt.com/products/dingbat" target="_blank" rel="noopener noreferrer">TOP1    Dingbat</a></h2>
 <p><img src="https://ph-files.imgix.net/launch-image-uploads/1029250e-c058-411f-aa06-21b49fe1fd7c/01bc8d921d76e80024d43c6e11b674b7e03fc81097a9ca7ba6fba5eb493a18e3.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Dingbat" loading="lazy"><br><br>
 <strong>【标语】</strong>：A free Mac widget that tells you which app just dinged<br>
@@ -38,7 +63,7 @@
     <title type="text">PH今日热榜 | 2026-12-29</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-29.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-29.html"/>
-    <updated>2027-01-01T16:17:35.317Z</updated>
+    <updated>2027-01-02T15:00:33.868Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-claude-saved-logins"><span></span></a><a href="https://www.producthunt.com/products/claude" target="_blank" rel="noopener noreferrer">TOP1    Claude Saved Logins</a></h2>
 <p><img src="https://ph-files.imgix.net/648209eb-bc9c-4d2d-9d1b-eb5641bc4ae0.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Claude Saved Logins" loading="lazy"><br><br>
 <strong>【标语】</strong>：Let Claude sign in to websites and keep working for you<br>
@@ -63,7 +88,7 @@
     <title type="text">PH今日热榜 | 2026-12-28</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-28.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-28.html"/>
-    <updated>2027-01-01T16:17:35.333Z</updated>
+    <updated>2027-01-02T15:00:33.875Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-ai-engineering-from-scratch"><span></span></a><a href="https://www.producthunt.com/products/ai-engineering-from-scratch" target="_blank" rel="noopener noreferrer">TOP1    AI Engineering from Scratch</a></h2>
 <p><img src="https://ph-files.imgix.net/launch-image-uploads/e38be2af-fc41-41d9-b5b0-7627603d6073/50758742957c3ead14faea1597b52d6bc7caf7e1dd4ad1ec2c5feb35f3c8fe2d.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="AI Engineering from Scratch" loading="lazy"><br><br>
 <strong>【标语】</strong>：From neural nets to production AI in 542 free lessons<br>
@@ -88,7 +113,7 @@
     <title type="text">PH今日热榜 | 2026-12-27</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-27.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-27.html"/>
-    <updated>2027-01-01T16:17:35.349Z</updated>
+    <updated>2027-01-02T15:00:33.886Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-product-hunt-wrapped-2026"><span></span></a><a href="https://www.producthunt.com/products/product-hunt-wrapped-2025" target="_blank" rel="noopener noreferrer">TOP1    Product Hunt Wrapped 2026</a></h2>
 <p><img src="https://ph-files.imgix.net/mcp-draft-media/62f8f481-d356-4d67-9af5-27635a7bee9e.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Product Hunt Wrapped 2026" loading="lazy"><br><br>
 <strong>【标语】</strong>：Your year as a maker on Product Hunt, as a story<br>
@@ -113,7 +138,7 @@
     <title type="text">PH今日热榜 | 2026-12-26</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-26.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-26.html"/>
-    <updated>2027-01-01T16:17:35.362Z</updated>
+    <updated>2027-01-02T15:00:33.896Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-google-flow-agent"><span></span></a><a href="https://www.producthunt.com/products/google-flow" target="_blank" rel="noopener noreferrer">TOP1    Google Flow Agent</a></h2>
 <p><img src="https://ph-files.imgix.net/launch-image-uploads/7d1fd6b7-06bb-41fa-8ddd-34c70f9e398a/db84c18a529032e33732aa36f332fc74139d6c7d1f7db2bce0b88d5ef77fd34c.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Google Flow Agent" loading="lazy"><br><br>
 <strong>【标语】</strong>：Make a 60-second video with voice and music in one chat<br>
@@ -138,7 +163,7 @@
     <title type="text">PH今日热榜 | 2026-12-25</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-25.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-25.html"/>
-    <updated>2027-01-01T16:17:35.376Z</updated>
+    <updated>2027-01-02T15:00:33.902Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-pushary-for-partners"><span></span></a><a href="https://www.producthunt.com/products/pushary" target="_blank" rel="noopener noreferrer">TOP1    Pushary for Partners</a></h2>
 <p><img src="https://ph-files.imgix.net/mcp-draft-media/39db724c-ae63-463a-8bd4-ef9aa0d0b629.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Pushary for Partners" loading="lazy"><br><br>
 <strong>【标语】</strong>：Bring users back when your AI agent needs their OK<br>
@@ -163,7 +188,7 @@
     <title type="text">PH今日热榜 | 2026-12-24</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-24.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-24.html"/>
-    <updated>2027-01-01T16:17:35.385Z</updated>
+    <updated>2027-01-02T15:00:33.913Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-21st"><span></span></a><a href="https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers" target="_blank" rel="noopener noreferrer">TOP1    21st</a></h2>
 <p><img src="https://ph-files.imgix.net/9ecbe554-b51c-4b30-b723-122545e08d07.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="21st" loading="lazy"><br><br>
 <strong>【标语】</strong>：Teach your coding agent your design taste<br>
@@ -188,7 +213,7 @@
     <title type="text">PH今日热榜 | 2026-12-23</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-23.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-23.html"/>
-    <updated>2027-01-01T16:17:35.402Z</updated>
+    <updated>2027-01-02T15:00:33.920Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-playyy"><span></span></a><a href="https://www.producthunt.com/products/playyy" target="_blank" rel="noopener noreferrer">TOP1    Playyy</a></h2>
 <p><img src="https://ph-files.imgix.net/mcp-draft-media/91e5600e-6120-487b-ab8b-857bfbfc1c77.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Playyy" loading="lazy"><br><br>
 <strong>【标语】</strong>：Create editable designs, decks &amp; sites on one AI canvas<br>
@@ -213,7 +238,7 @@
     <title type="text">PH今日热榜 | 2026-12-22</title>
     <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-22.html</id>
     <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-22.html"/>
-    <updated>2027-01-01T16:17:35.422Z</updated>
+    <updated>2027-01-02T15:00:33.930Z</updated>
     <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-shop-honestly"><span></span></a><a href="https://www.producthunt.com/products/honestly" target="_blank" rel="noopener noreferrer">TOP1    Shop Honestly</a></h2>
 <p><img src="https://ph-files.imgix.net/0ba35110-d01e-44e8-989b-94dc65fa49f1.jpeg?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Shop Honestly" loading="lazy"><br><br>
 <strong>【标语】</strong>：Honest reviews from social media, right where you shop<br>
@@ -233,30 +258,5 @@
 ]]></content>
     <category term="PH"/>
     <published>2026-12-22T00:00:00.000Z</published>
-  </entry>
-  <entry>
-    <title type="text">PH今日热榜 | 2026-12-21</title>
-    <id>https://github.camscanner.top/daily/posts/PH-daily-2026-12-21.html</id>
-    <link href="https://github.camscanner.top/daily/posts/PH-daily-2026-12-21.html"/>
-    <updated>2027-01-01T16:17:35.431Z</updated>
-    <summary type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-take-take-take"><span></span></a><a href="https://www.producthunt.com/products/take-take-take" target="_blank" rel="noopener noreferrer">TOP1    Take Take Take</a></h2>
-<p><img src="https://ph-files.imgix.net/939834b3-344c-4d8e-8c16-006f82d338d3.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Take Take Take" loading="lazy"><br><br>
-<strong>【标语】</strong>：Play chess, improve your game, and share your journey<br>
-<strong>【介绍】</strong>：Take Take Take is a platform for playing, learning and sharing chess. Play for free on web, iOS and Android, get game reviews, coach sessions and puzzles, and join a community of chess fans. Co-founded by Magnus Carlsen.<br>
-<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/IJ44P6CTJC6QTX" target="_blank" rel="noopener noreferrer">立即访问</a><br>
-<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/take-take-take" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>]]></summary>
-    <content type="html"><![CDATA[<h2><a class="header-anchor" href="#top1-take-take-take"><span></span></a><a href="https://www.producthunt.com/products/take-take-take" target="_blank" rel="noopener noreferrer">TOP1    Take Take Take</a></h2>
-<p><img src="https://ph-files.imgix.net/939834b3-344c-4d8e-8c16-006f82d338d3.png?auto=format&amp;fit=crop&amp;frame=1&amp;h=512&amp;w=1024" alt="Take Take Take" loading="lazy"><br><br>
-<strong>【标语】</strong>：Play chess, improve your game, and share your journey<br>
-<strong>【介绍】</strong>：Take Take Take is a platform for playing, learning and sharing chess. Play for free on web, iOS and Android, get game reviews, coach sessions and puzzles, and join a community of chess fans. Co-founded by Magnus Carlsen.<br>
-<strong>【官网】</strong>：<a href="https://www.producthunt.com/r/IJ44P6CTJC6QTX" target="_blank" rel="noopener noreferrer">立即访问</a><br>
-<strong>【Product Hunt】</strong>：<a href="https://www.producthunt.com/products/take-take-take" target="_blank" rel="noopener noreferrer">View on Product Hunt</a><br><br></p>
-<p><strong>关键词</strong>：chess,Play,your,game,Take,improve<br>
-<strong>票数</strong>： 🔺248<br>
-<strong>是否精选</strong>：是<br>
-<strong>发布时间</strong>：2026年12月21日 PM04:01 (北京时间)<br><br></p>
-]]></content>
-    <category term="PH"/>
-    <published>2026-12-21T00:00:00.000Z</published>
   </entry>
 </feed>
